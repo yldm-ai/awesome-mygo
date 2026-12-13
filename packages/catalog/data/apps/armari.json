@@ -1,0 +1,31 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "armari",
+	"name": "armari",
+	"author": "signalridge",
+	"kind": "web",
+	"platforms": ["mac", "linux"],
+	"category": "ReferenceApplication",
+	"group": "notes",
+	"url": "https://signalridge.github.io/armari/",
+	"repo": "signalridge/armari",
+	"summary": {
+		"en": "A local-first desktop paper library and PDF reader with citation graph, WebDAV sync, and MCP server.",
+		"zh-CN": "本地优先的学术论文库与 PDF 阅读器，内置引文图谱、WebDAV 同步和 MCP 服务。",
+		"zh-TW": "本地優先的學術論文庫與 PDF 閱讀器，內建引文圖譜、WebDAV 同步與 MCP 服務。",
+		"ja": "引用グラフ・WebDAV 同期・MCP サーバーを備えたローカルファーストの論文ライブラリ＆PDF リーダー。",
+		"ko": "인용 그래프, WebDAV 동기화, MCP 서버를 내장한 로컬 우선 논문 라이브러리 및 PDF 리더."
+	},
+	"description": {
+		"en": "A local-first paper library and PDF reader for researchers, shipped as a single pure-Go binary with no cgo. PDFs, metadata, highlights, notes, and a full-text FTS5 index stay on your machine in SQLite, paired with a built-in PDF reader, local citation graph, Zotero/BibTeX/arXiv import, and conflict-safe WebDAV sync. The same binary runs as a macOS desktop app or a headless Linux server, exposing the same operations over the UI, CLI, HTTP, and MCP.",
+		"zh-CN": "面向研究者的本地优先学术论文库与 PDF 阅读器，采用纯 Go 无 cgo 单二进制分发。PDF、元数据、高亮批注、笔记与 FTS5 全文索引全部保存在本地 SQLite 中，内置多标签 PDF 阅读器、本地引文图谱、Zotero/BibTeX/arXiv 导入和带锁保护的 WebDAV 同步。同一个二进制既可作为 macOS 桌面应用运行，也可作为 Linux 无头服务端部署，通过界面、CLI、HTTP 与 MCP 共享同一套操作。",
+		"zh-TW": "面向研究者的本地優先學術論文庫與 PDF 閱讀器，採用純 Go 無 cgo 單一二進位檔發佈。PDF、中繼資料、重點標註、筆記與 FTS5 全文索引皆儲存在本地 SQLite 中，內建多分頁 PDF 閱讀器、本地引文圖譜、Zotero/BibTeX/arXiv 匯入以及具鎖定保護的 WebDAV 同步。同一個二進位檔既可作為 macOS 桌面應用執行，也能部署為 Linux 無頭伺服器，透過介面、CLI、HTTP 與 MCP 共用同一套操作。",
+		"ja": "研究者向けのローカルファーストな論文ライブラリ兼 PDF リーダー。cgo を使わない純 Go の単一バイナリで動作し、PDF・メタデータ・ハイライト・ノート・FTS5 全文検索インデックスをすべてローカルの SQLite に保存します。マルチタブ PDF リーダー、ローカル引用グラフ、Zotero/BibTeX/arXiv インポート、ロック付き WebDAV 同期を内蔵し、macOS デスクトップアプリとしても Linux ヘッドレスサーバーとしても同一の操作を UI・CLI・HTTP・MCP から利用できます。",
+		"ko": "연구자를 위한 로컬 우선 논문 라이브러리 겸 PDF 리더로, cgo 없는 순수 Go 단일 바이너리로 배포됩니다. PDF, 메타데이터, 하이라이트, 노트, FTS5 전문 검색 인덱스를 모두 로컬 SQLite에 저장하며, 멀티탭 PDF 리더, 로컬 인용 그래프, Zotero/BibTeX/arXiv 가져오기, 잠금 보호 WebDAV 동기화를 내장했습니다. 같은 바이너리로 macOS 데스크톱 앱과 Linux 헤드리스 서버를 모두 실행할 수 있으며, UI·CLI·HTTP·MCP에서 동일한 작업을 공유합니다."
+	},
+	"screenshot": "armari.svg",
+	"icon": {
+		"file": "armari.webp"
+	},
+	"added": "2026-12-13T15:42:00Z"
+}
