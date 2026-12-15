@@ -6,11 +6,11 @@
 	"tag": "theme",
 	"surface": "native",
 	"summary": {
-		"en": "A complete native UI solution for MyGo, written in Go: a large component library with forms, overlays, tables and native charts, light and dark theme tokens you can override or replace, window layouts, shader effects, and skills for coding agents. The live gallery shows every component with its source and a searchable Lucide icon browser.",
-		"zh-CN": "面向 MyGo 的完整原生 UI 方案，纯 Go 实现：包含表单、浮层、表格与原生图表的大型组件库，可覆盖或整体替换的明暗主题 Token，窗口布局、Shader 特效，以及供编码智能体使用的 Skills。在线 Gallery 展示每个组件及其源码，并带有可搜索的 Lucide 图标浏览器。",
-		"zh-TW": "面向 MyGo 的完整原生 UI 方案，純 Go 實作：包含表單、浮層、表格與原生圖表的大型元件庫，可覆寫或整體替換的深淺色主題 Token，視窗佈局、Shader 特效，以及供程式碼代理使用的 Skills。線上 Gallery 展示每個元件及其原始碼，並附有可搜尋的 Lucide 圖示瀏覽器。",
-		"ja": "MyGo 向けの完全なネイティブ UI ソリューション。Go 製で、フォーム、オーバーレイ、テーブル、ネイティブチャートを含む大規模なコンポーネント群、上書きも丸ごと差し替えもできる明暗テーマトークン、ウィンドウレイアウト、シェーダーエフェクト、コーディングエージェント向けスキルを収録。ライブギャラリーでは各コンポーネントをソース付きで確認でき、検索できる Lucide アイコンブラウザーも備えています。",
-		"ko": "MyGo를 위한 완전한 네이티브 UI 솔루션. Go로 작성되었으며 폼, 오버레이, 테이블, 네이티브 차트를 포함한 대규모 컴포넌트 라이브러리, 재정의하거나 통째로 교체할 수 있는 라이트·다크 테마 토큰, 창 레이아웃, 셰이더 효과, 코딩 에이전트용 스킬을 제공합니다. 라이브 갤러리에서 모든 컴포넌트를 소스와 함께 볼 수 있고, 검색 가능한 Lucide 아이콘 브라우저도 제공합니다."
+		"en": "Complete cross-platform UI kit for MyGo, running natively on macOS, Windows, and Linux and in the browser via WebAssembly: 50+ core primitives (113 documented components) with Oklab light/dark tokens and GPU-accelerated native charts, 22 interactive blocks, 12 full app screens, and Icons Studio (273 sets, 538k+ icons) with pure-Go/WASM neural Draw to Match sketch search, visually similar icon lookup, and bilingual search.",
+		"zh-CN": "面向 MyGo 的完整跨平台 UI 套件，原生运行于 macOS、Windows 与 Linux 并支持 WebAssembly 浏览器交付：包含 50+ 核心基础控件（共 113 个文档化组件）、Oklab 明暗主题令牌与 GPU 加速原生图表、22 个交互区块、12 个完整应用界面，以及收录 273 套图标集 / 538k+ 图标的 Icons Studio，内置纯 Go/WASM 神经网络 Draw to Match 手绘搜图、相似图标检索与双语搜索。",
+		"zh-TW": "面向 MyGo 的完整跨平台 UI 套件，可原生執行於 macOS、Windows 與 Linux，並支援 WebAssembly 瀏覽器交付：涵蓋 50+ 核心基礎元件（共 113 個文件化元件）、Oklab 深淺色主題權杖與 GPU 加速原生圖表、22 個互動區塊、12 個完整應用畫面，以及收錄 273 套圖示集 / 538k+ 圖示的 Icons Studio，內建純 Go/WASM 神經網路 Draw to Match 手繪搜圖、相似圖示檢索與雙語搜尋。",
+		"ja": "macOS、Windows、Linux でネイティブ動作し、WebAssembly によるブラウザー配信にも対応する MyGo 向けクロスプラットフォーム UI キット。50 以上の基本プリミティブ（ドキュメント化コンポーネント全 113 種）、Oklab 明暗テーマトークン、GPU アクセラレーション対応ネイティブチャート、22 のインタラクティブブロック、12 のフルアプリ画面に加え、273 セット・538k+ アイコン収録の Icons Studio（純 Go/WASM ニューラル Draw to Match 手描き検索・類似アイコン検索・バイリンガル検索）を備えます。",
+		"ko": "macOS·Windows·Linux 네이티브 실행과 WebAssembly 브라우저 배포를 모두 지원하는 MyGo 크로스 플랫폼 UI 키트입니다. Oklab 라이트·다크 테마 토큰과 GPU 가속 네이티브 차트를 포함한 50개 이상의 핵심 프리미티브(문서화된 컴포넌트 113종), 22개 인터랙티브 블록, 12개 전체 앱 화면, 그리고 순수 Go/WASM 신경망 Draw to Match 스케치 검색·유사 아이콘 탐색·이중 언어 검색을 갖춘 273개 세트 / 538k+ 아이콘 규모의 Icons Studio를 제공합니다."
 	},
 	"repo": "Cyenoch/mygoui",
 	"url": "https://github.com/Cyenoch/mygoui",
