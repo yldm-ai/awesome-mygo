@@ -1,0 +1,28 @@
+{
+	"$schema": "../schema/state.schema.json",
+	"slug": "mygostack",
+	"name": "MyGo Stack",
+	"author": "Cyenoch",
+	"summary": {
+		"en": "A headless, zero-reflection application toolkit for Go and MyGo (v0.3.0), providing 11 independent packages with zero cross-dependencies (router, query, form, db/persist, table, action, fuzzy, selection, fsm, history, pace) plus optional mygostackgen codegen for native desktop and WebAssembly apps, usable directly with egoist/mygo or paired with MyGo UI.",
+		"zh-CN": "面向 Go 与 MyGo 的无头、零反射应用工具集（v0.3.0），提供 11 个零交叉依赖的独立包（router、query、form、db/persist、table、action、fuzzy、selection、fsm、history、pace）及可选的 mygostackgen 代码生成器，适用于原生桌面与 WebAssembly 应用，可搭配 egoist/mygo 直接使用或与 MyGo UI 组合。",
+		"zh-TW": "面向 Go 與 MyGo 的無頭、零反射應用工具集（v0.3.0），提供 11 個零交叉依賴的獨立套件（router、query、form、db/persist、table、action、fuzzy、selection、fsm、history、pace）及可選的 mygostackgen 程式碼產生器，適用於原生桌面與 WebAssembly 應用，可搭配 egoist/mygo 直接使用或與 MyGo UI 組合。",
+		"ja": "Go・MyGo 向けのヘッドレス・ゼロリフレクションなアプリケーションツールキット（v0.3.0）。相互依存のない 11 個の独立パッケージ（router、query、form、db/persist、table、action、fuzzy、selection、fsm、history、pace）と任意の mygostackgen コード生成を備え、ネイティブデスクトップや WebAssembly アプリ向けに egoist/mygo 単体でも MyGo UI との組み合わせでも利用できます。",
+		"ko": "Go 및 MyGo용 헤드리스·제로 리플렉션 애플리케이션 툴킷(v0.3.0)입니다. 상호 의존성이 없는 11개의 독립 패키지(router, query, form, db/persist, table, action, fuzzy, selection, fsm, history, pace)와 선택적 mygostackgen 코드 생성기를 제공하며, 네이티브 데스크톱 및 WebAssembly 앱에서 egoist/mygo와 직접 사용하거나 MyGo UI와 함께 사용할 수 있습니다."
+	},
+	"repo": "Cyenoch/mygostack",
+	"url": "https://github.com/Cyenoch/mygostack",
+	"homepage": "https://cyenoch.github.io/mygostack/",
+	"install": "go get github.com/Cyenoch/mygostack@latest",
+	"tags": [
+		"state",
+		"query",
+		"form",
+		"router",
+		"table",
+		"headless",
+		"wasm"
+	],
+	"screenshot": "mygostack.webp",
+	"added": "2026-12-16T08:57:00Z"
+}
