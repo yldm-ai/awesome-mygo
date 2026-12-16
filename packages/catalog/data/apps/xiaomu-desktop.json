@@ -16,7 +16,7 @@
 		"en": "A native video player for macOS, Windows and Linux with support for media servers, TVBox and IPTV.",
 		"zh-CN": "支持 macOS、Windows 和 Linux 的原生播放器，可播放本地视频、访问远程媒体库，支持 TVBox 和 IPTV。",
 		"zh-TW": "適用於 macOS、Windows 和 Linux 的原生播放器，可播放本機影片、存取遠端媒體庫，支援 TVBox 和 IPTV。",
-		"ja": "macOS、Windows、Linux 向けのネイティブプレーヤー。ローカル動画、リモートメディアライブラリ、TVBox、IPTV に対応。",
+		"ja": "macOS、Windows、Linux 向けの動画プレーヤー。ローカル動画、メディアサーバー、TVBox、IPTV に対応。",
 		"ko": "macOS, Windows, Linux용 네이티브 플레이어로 로컬 동영상, 원격 미디어 라이브러리, TVBox, IPTV를 지원합니다."
 	},
 	"description": {
