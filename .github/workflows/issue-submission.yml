@@ -23,7 +23,7 @@ permissions:
 jobs:
   submit:
     # Only open issues with the path line the form writes, so other issues cost no install; the script decides the rest.
-    if: github.repository == 'yldm-tech/awesome-mygo' && (github.event_name == 'workflow_dispatch' || (github.event.issue.state == 'open' && contains(github.event.issue.body, '`packages/catalog/data/')))
+    if: github.repository == 'yldm-ai/awesome-mygo' && (github.event_name == 'workflow_dispatch' || (github.event.issue.state == 'open' && contains(github.event.issue.body, '`packages/catalog/data/')))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

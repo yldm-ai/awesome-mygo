@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   score:
-    if: github.repository == 'yldm-tech/awesome-mygo'
+    if: github.repository == 'yldm-ai/awesome-mygo'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

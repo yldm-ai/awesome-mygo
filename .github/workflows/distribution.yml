@@ -44,7 +44,7 @@ permissions:
 
 jobs:
   plan:
-    if: github.repository == 'yldm-tech/awesome-mygo'
+    if: github.repository == 'yldm-ai/awesome-mygo'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -112,7 +112,7 @@ jobs:
   # No token reaches the check jobs: they download third parties' installers, which are public, and need nothing else from GitHub, so checkout keeps no credentials in the workspace.
   check-mac:
     needs: plan
-    if: github.repository == 'yldm-tech/awesome-mygo' && needs.plan.outputs.mac != '0'
+    if: github.repository == 'yldm-ai/awesome-mygo' && needs.plan.outputs.mac != '0'
     runs-on: macos-latest
     timeout-minutes: 180
     steps:
@@ -149,7 +149,7 @@ jobs:
 
   check-win:
     needs: plan
-    if: github.repository == 'yldm-tech/awesome-mygo' && needs.plan.outputs.win != '0'
+    if: github.repository == 'yldm-ai/awesome-mygo' && needs.plan.outputs.win != '0'
     runs-on: windows-latest
     timeout-minutes: 180
     defaults:
@@ -191,7 +191,7 @@ jobs:
   merge:
     needs: [plan, check-mac, check-win]
     if: >-
-      !cancelled() && github.repository == 'yldm-tech/awesome-mygo' && needs.plan.result == 'success'
+      !cancelled() && github.repository == 'yldm-ai/awesome-mygo' && needs.plan.result == 'success'
       && needs.check-mac.result != 'failure' && needs.check-mac.result != 'cancelled'
       && needs.check-win.result != 'failure' && needs.check-win.result != 'cancelled'
     runs-on: ubuntu-latest
