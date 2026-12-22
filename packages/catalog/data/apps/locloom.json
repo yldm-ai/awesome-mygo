@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "locloom",
 	"name": "LocLoom",
-	"author": "cxxzsh",
+	"author": "notzsh",
 	"kind": "native",
 	"platforms": [
 		"win",
@@ -10,8 +10,8 @@
 		"mac"
 	],
 	"group": "dev",
-	"url": "https://github.com/cxxzsh/locloom",
-	"repo": "cxxzsh/locloom",
+	"url": "https://github.com/notzsh/locloom",
+	"repo": "notzsh/locloom",
 	"summary": {
 		"en": "A localization workbench that fills translations in eight string formats and saves files intact.",
 		"zh-CN": "本地化工作台：为 8 种字符串文件格式补全翻译，并原样无损写回。",
