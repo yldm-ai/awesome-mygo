@@ -2,7 +2,7 @@
 	"$schema": "../schema/ui.schema.json",
 	"slug": "mygo-kubai-icons",
 	"name": "Kubai Icons for MyGo",
-	"author": "yldm-tech",
+	"author": "yldm-ai",
 	"tag": "icons",
 	"surface": "native",
 	"summary": {
@@ -12,8 +12,8 @@
 		"ja": "Kubai Icons の 2,871 個のアイコンを MyGo のネイティブ UI で。ホバーすると Web 版と同じように動きます：フォルダーが開き、封筒の封が切れます。型付きの Go 関数で使え、アクセント色、ソフトな見た目、角のバッジも指定できます。kubai087/kubai-icons の非公式移植です。",
 		"ko": "Kubai Icons의 아이콘 2,871개를 MyGo 네이티브 UI에서 씁니다. 마우스를 올리면 웹과 똑같이 움직입니다: 폴더가 열리고 봉투가 뜯깁니다. 타입이 있는 Go 함수로 부르며 강조 색, 부드러운 스타일, 모서리 배지를 정할 수 있습니다. kubai087/kubai-icons의 비공식 포팅입니다."
 	},
-	"repo": "yldm-tech/mygo-kubai-icons",
-	"url": "https://github.com/yldm-tech/mygo-kubai-icons",
+	"repo": "yldm-ai/mygo-kubai-icons",
+	"url": "https://github.com/yldm-ai/mygo-kubai-icons",
 	"homepage": "https://kubai.yldm.ai",
 	"screenshot": "mygo-kubai-icons.webp",
 	"added": "2026-11-09T07:21:12Z"
