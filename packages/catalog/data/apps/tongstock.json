@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tongstock",
+	"name": "TongStock",
+	"author": "sjzsdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://github.com/sjzsdu/tongstock",
+	"repo": "sjzsdu/tongstock",
+	"summary": {
+		"en": "AI-assisted A-share research: daily stock picks, backtested rules and when to sell your holdings.",
+		"zh-CN": "AI 辅助的 A 股研究工具：每日选股、回测方法，判断持仓何时卖出。",
+		"zh-TW": "AI 輔助的 A 股研究工具：每日選股、回測方法，判斷持股何時賣出。",
+		"ja": "AI が支援する A 株リサーチツール。毎日の銘柄選び、バックテスト、保有株の売り時判断。",
+		"ko": "AI가 돕는 A주 리서치 도구. 매일 종목 선정, 백테스트, 보유 종목 매도 판단."
+	},
+	"description": {
+		"en": "The desktop client of TongStock, an A-share research tool, drawn with MyGo's native UI; its command-line version is built separately. AI proposes and explains investment rules, and a deterministic engine backtests them on real A-share data, picks stocks each day and says whether to hold, watch, reduce or exit a holding, declining to recommend when data or evidence fall short.",
+		"zh-CN": "A 股投资研究工具 TongStock 的桌面端，由 MyGo 原生 UI 绘制；同一工具的命令行版本另行构建。AI 负责提出并解释投资规律，确定性引擎用真实 A 股数据对其回测、每日选股，并对持仓给出持有、观察、减仓或清仓的判断；数据或证据不足时会拒绝推荐。",
+		"zh-TW": "A 股投資研究工具 TongStock 的桌面版，由 MyGo 原生 UI 繪製；同一工具的命令列版本另行建置。AI 負責提出並解釋投資規律，確定性引擎以真實 A 股資料進行回測、每日選股，並對持股給出續抱、觀察、減碼或出場的判斷；資料或證據不足時會拒絕推薦。",
+		"ja": "A 株の投資リサーチツール TongStock のデスクトップ版で、MyGo のネイティブ UI で描かれています。コマンドライン版は別に作られています。AI が投資の法則を提案・説明し、決定論的なエンジンが実際の A 株データでバックテストして毎日の銘柄を選び、保有株について保有・様子見・縮小・手仕舞いを判断します。データや根拠が足りないときは推奨しません。",
+		"ko": "A주 투자 리서치 도구 TongStock의 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그렸습니다. 명령줄 버전은 따로 만들어집니다. AI가 투자 규칙을 제안하고 설명하면, 결정론적 엔진이 실제 A주 데이터로 백테스트하고 매일 종목을 고르며 보유 종목에 대해 보유, 관망, 축소, 청산을 판단합니다. 데이터나 근거가 부족하면 추천하지 않습니다."
+	},
+	"icon": {
+		"file": "tongstock.webp"
+	},
+	"screenshot": "tongstock.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
