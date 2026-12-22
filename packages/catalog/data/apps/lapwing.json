@@ -10,8 +10,8 @@
 		"mac"
 	],
 	"group": "agents",
-	"url": "https://github.com/open-free-llm-api/lapwing",
-	"repo": "open-free-llm-api/lapwing",
+	"url": "https://github.com/open-free-llm-api/openlapwing",
+	"repo": "open-free-llm-api/openlapwing",
 	"summary": {
 		"en": "A local gateway that routes coding agents like Claude Code and Codex to any model provider.",
 		"zh-CN": "本地 AI 网关，让 Claude Code、Codex 等编程智能体接入任意模型。",
