@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "kitter",
+	"name": "Kitter",
+	"author": "what1f",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://kitter.shens.dev",
+	"repo": "what1f/kitter",
+	"summary": {
+		"en": "Keeps AI coding agent skills in one library and installs only the ones each project needs.",
+		"zh-CN": "把 AI 编程代理的技能集中在一个库里，按项目只安装需要的那些。",
+		"zh-TW": "把 AI 程式開發代理的技能集中在一個庫裡，依專案只安裝需要的部分。",
+		"ja": "AI コーディングエージェントのスキルを一つのライブラリで管理し、プロジェクトごとに必要な分だけ入れる。",
+		"ko": "AI 코딩 에이전트 스킬을 한 라이브러리에 모아 두고 프로젝트마다 필요한 것만 설치합니다."
+	},
+	"description": {
+		"en": "A desktop app for managing Agent Skills across projects, drawn with MyGo's native UI with no Electron or web view. It keeps each skill in one library, links the chosen ones into each project for Claude Code, Cursor, Codex and other agents, and shows what every agent actually loads with an estimated token cost. The standalone kitter CLI shares its core but is built and shipped separately.",
+		"zh-CN": "跨项目管理 Agent Skills 的桌面应用，用 MyGo 原生 UI 绘制，没有 Electron，也没有 Web 视图。所有技能集中在一个库里，按需链接到各个项目，供 Claude Code、Cursor、Codex 等代理使用，并能查看每个代理实际加载的技能及预估的 token 开销。独立的 kitter 命令行工具与它共用核心，但单独构建和发布。",
+		"zh-TW": "跨專案管理 Agent Skills 的桌面應用程式，以 MyGo 原生 UI 繪製，沒有 Electron，也沒有 Web 視圖。所有技能集中在一個庫中，依需要連結到各個專案，供 Claude Code、Cursor、Codex 等代理使用，並能查看每個代理實際載入的技能與預估的 token 用量。獨立的 kitter 命令列工具與它共用核心，但另外建置與發布。",
+		"ja": "プロジェクトをまたいで Agent Skills を管理するデスクトップアプリで、MyGo のネイティブ UI で描かれ、Electron も Web ビューも使いません。スキルを一つのライブラリにまとめ、必要なものを各プロジェクトにリンクして Claude Code、Cursor、Codex などのエージェントで使えるようにし、各エージェントが実際に読み込むスキルと推定トークン量を確認できます。単体の kitter CLI はコアを共有しますが、別にビルド・配布されています。",
+		"ko": "여러 프로젝트의 Agent Skills를 관리하는 데스크톱 앱으로, MyGo의 네이티브 UI로 그렸으며 Electron도 웹 뷰도 쓰지 않습니다. 스킬을 한 라이브러리에 모아 두고 필요한 것만 각 프로젝트에 링크해 Claude Code, Cursor, Codex 등의 에이전트가 쓰게 하며, 에이전트마다 실제로 불러오는 스킬과 예상 토큰 비용을 보여 줍니다. 독립 실행형 kitter CLI는 같은 코어를 쓰지만 따로 빌드하고 배포합니다."
+	},
+	"icon": {
+		"file": "kitter.webp"
+	},
+	"screenshot": "kitter.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
