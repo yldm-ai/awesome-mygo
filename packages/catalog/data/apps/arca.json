@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "arca",
+	"name": "Arca",
+	"author": "Uno5and",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/Uno5and/Arca",
+	"repo": "Uno5and/Arca",
+	"summary": {
+		"en": "A Windows app manager and launcher with workspaces, tray control and winget updates.",
+		"zh-CN": "Windows 本地应用管理与快捷工作台，支持托盘收纳和 winget 升级。",
+		"zh-TW": "Windows 本機應用程式管理與快捷工作台，支援系統匣收納和 winget 升級。",
+		"ja": "ワークスペース、トレイ格納、winget 更新に対応した Windows 用アプリ管理ツール。",
+		"ko": "작업 공간, 트레이 관리, winget 업데이트를 갖춘 Windows 앱 관리 도구."
+	},
+	"description": {
+		"en": "A local app manager for Windows 10 and 11, evolved from WinTray and drawn with MyGo's native UI. Workspaces gather apps, links and folders and can import browser bookmark folders; the app list covers Win32, UWP and portable apps, with winget upgrades and uninstalls that send leftovers to the Recycle Bin. It also manages startup and tray windows, and finds 21 NirSoft tools to download on demand.",
+		"zh-CN": "面向 Windows 10 / 11 的本地应用管理工具，基于 WinTray 演进，由 MyGo 原生 UI 绘制。工作区可收纳应用、网址与文件夹，并能导入浏览器书签文件夹；应用列表涵盖 Win32、UWP 与绿色软件，支持 winget 升级，卸载残留移入回收站。还可管理开机自启与托盘窗口，并按需下载 21 款 NirSoft 排障工具。",
+		"zh-TW": "適用於 Windows 10 / 11 的本機應用程式管理工具，由 WinTray 演進而來，以 MyGo 原生 UI 繪製。工作區可收納應用程式、網址與資料夾，並能匯入瀏覽器書籤資料夾；應用程式清單涵蓋 Win32、UWP 與免安裝軟體，支援 winget 升級，解除安裝的殘留會移至資源回收筒。還可管理開機啟動與系統匣視窗，並視需要下載 21 款 NirSoft 疑難排解工具。",
+		"ja": "WinTray から発展し、MyGo のネイティブ UI で描かれた Windows 10 / 11 用のアプリ管理ツール。ワークスペースにアプリ、リンク、フォルダーをまとめ、ブラウザーのブックマークフォルダーも取り込めます。Win32、UWP、ポータブルアプリを一覧し、winget で更新でき、アンインストール後の残りはごみ箱へ移します。自動起動とトレイの管理や、21 種の NirSoft ツールの検索とダウンロードにも対応します。",
+		"ko": "WinTray에서 발전해 MyGo의 네이티브 UI로 그린 Windows 10 / 11용 앱 관리 도구입니다. 작업 공간에 앱, 링크, 폴더를 모으고 브라우저 북마크 폴더를 가져올 수 있습니다. Win32, UWP, 포터블 앱을 한곳에 보여 주고 winget으로 업그레이드하며, 제거 후 남은 파일은 휴지통으로 옮깁니다. 시작 프로그램과 트레이 창을 관리하고 NirSoft 도구 21종을 필요할 때 내려받을 수도 있습니다."
+	},
+	"icon": {
+		"file": "arca.webp"
+	},
+	"screenshot": "arca.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-22T08:39:37Z"
+}
