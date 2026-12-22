@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "inferyard-studio",
 	"name": "InferYard Studio",
-	"author": "sunny0826",
+	"author": "evolocal",
 	"kind": "native",
 	"platforms": [
 		"win",
@@ -10,8 +10,8 @@
 		"mac"
 	],
 	"group": "ai",
-	"url": "https://github.com/sunny0826/inferyard/tree/main/studio",
-	"repo": "sunny0826/inferyard",
+	"url": "https://github.com/evolocal/inferyard/tree/main/studio",
+	"repo": "evolocal/inferyard",
 	"summary": {
 		"en": "Benchmark local AI models and engines on your own machine, with verifiable reports.",
 		"zh-CN": "在自己的电脑上测评本地 AI 模型与推理引擎，生成可核验的报告。",
