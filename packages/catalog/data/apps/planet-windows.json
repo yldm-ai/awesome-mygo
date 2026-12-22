@@ -2,12 +2,14 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "planet-windows",
 	"name": "Kinpage",
-	"author": "puremixlab",
+	"author": "eachroot",
 	"kind": "native",
-	"platforms": ["win"],
+	"platforms": [
+		"win"
+	],
 	"group": "notes",
-	"url": "https://github.com/puremixlab/kinpage",
-	"repo": "puremixlab/kinpage",
+	"url": "https://github.com/eachroot/kinpage",
+	"repo": "eachroot/kinpage",
 	"summary": {
 		"en": "Write Markdown, publish blogs to IPFS, and follow RSS feeds in a native Windows app.",
 		"zh-CN": "邻页是一款 Windows 原生应用，支持 Markdown 写作、IPFS 博客发布和 RSS 订阅。",
