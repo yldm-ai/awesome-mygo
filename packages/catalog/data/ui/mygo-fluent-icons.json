@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygo-fluent-icons",
+	"name": "mygo-fluent-icons",
+	"author": "labulakalia",
+	"tag": "icons",
+	"surface": "native",
+	"summary": {
+		"en": "Microsoft's Fluent System Icons as Go constants for MyGo native UI, in regular, filled, light and color styles. Icons you don't use stay out of the binary, and a gallery app lets you search them.",
+		"zh-CN": "用于 MyGo 原生 UI 的微软 Fluent System Icons，以 Go 常量提供 regular、filled、light 和 color 样式；未使用的图标不会打包进程序，附带可搜索的图标浏览器。",
+		"zh-TW": "用於 MyGo 原生 UI 的微軟 Fluent System Icons，以 Go 常數提供 regular、filled、light 和 color 樣式；未使用的圖示不會編入程式，附帶可搜尋的圖示瀏覽器。",
+		"ja": "Microsoft の Fluent System Icons を MyGo のネイティブ UI で使える Go の定数として提供。regular・filled・light・color の各スタイルに対応し、使わないアイコンはバイナリに含まれません。検索できるギャラリーアプリも付属。",
+		"ko": "Microsoft Fluent System Icons를 MyGo 네이티브 UI용 Go 상수로 제공합니다. regular, filled, light, color 스타일을 지원하고, 쓰지 않는 아이콘은 바이너리에 포함되지 않으며, 검색할 수 있는 갤러리 앱이 함께 제공됩니다."
+	},
+	"repo": "labulakalia/mygo-fluent-icons",
+	"url": "https://github.com/labulakalia/mygo-fluent-icons",
+	"screenshot": "mygo-fluent-icons.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-12-22T08:39:37Z"
+}
