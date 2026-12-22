@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vencord-installer",
+	"name": "Vencord Installer",
+	"author": "Vencord",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/Vencord/Installer",
+	"repo": "Vencord/Installer",
+	"summary": {
+		"en": "Installs Vencord, a client mod for the Discord desktop app, with a GUI or a command-line tool.",
+		"zh-CN": "为 Discord 桌面版安装 Vencord 客户端模组，有图形界面和命令行版。",
+		"zh-TW": "為 Discord 桌面版安裝 Vencord 用戶端模組，有圖形介面和命令列版。",
+		"ja": "Discord デスクトップ版に MOD の Vencord を入れるツール。GUI と CLI 付き。",
+		"ko": "Discord 데스크톱 앱에 클라이언트 모드 Vencord를 설치합니다. GUI와 CLI 제공."
+	},
+	"description": {
+		"en": "An installer for Vencord, a client mod for the Discord desktop app, drawn with MyGo's native UI. It comes as a graphical app and as a separate command-line build, both released for Windows, macOS and Linux.",
+		"zh-CN": "Vencord 是 Discord 桌面版的客户端模组，这是它的安装程序，由 MyGo 原生 UI 绘制。除了图形界面版，还有单独的命令行版，两者都提供 Windows、macOS 和 Linux 版本。",
+		"zh-TW": "Vencord 是 Discord 桌面版的用戶端模組，這是它的安裝程式，由 MyGo 原生 UI 繪製。除了圖形介面版，還有獨立的命令列版，兩者都提供 Windows、macOS 和 Linux 版本。",
+		"ja": "Discord デスクトップ版向けのクライアント MOD、Vencord のインストーラーで、MyGo のネイティブ UI で描かれています。GUI 版とは別にコマンドライン版もあり、どちらも Windows・macOS・Linux 向けに配布されています。",
+		"ko": "Discord 데스크톱 앱용 클라이언트 모드 Vencord의 설치 프로그램으로, MyGo의 네이티브 UI로 그렸습니다. GUI 앱과 별도의 명령줄 버전이 있으며, 둘 다 Windows, macOS, Linux용으로 배포됩니다."
+	},
+	"icon": {
+		"file": "vencord-installer.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "vencord-installer.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
