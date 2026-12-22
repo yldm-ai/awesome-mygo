@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "antigravity-studio",
+	"name": "Antigravity Studio",
+	"author": "yuzhiqiang1993",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://yuzhiqiang1993.github.io/antigravity-studio/",
+	"repo": "yuzhiqiang1993/antigravity-studio",
+	"summary": {
+		"en": "A local proxy for Antigravity that pools Google accounts and adds models from your own API keys.",
+		"zh-CN": "Antigravity 本地代理：多 Google 账号轮换，可接自带 Key 的模型。",
+		"zh-TW": "Antigravity 本機代理：多 Google 帳號輪換，可接自備 Key 的模型。",
+		"ja": "Antigravity 用ローカルプロキシ。複数 Google アカウントの自動切替と独自キーのモデル接続。",
+		"ko": "Antigravity용 로컬 프록시. 여러 Google 계정 자동 전환과 자체 키 모델 연결."
+	},
+	"description": {
+		"en": "A desktop tool that runs a local proxy for the Antigravity App, IDE, CLI and VS Code extension, with no telemetry and no relay server. It pools Google accounts and switches when one hits its limits, connects OpenAI, Anthropic, DeepSeek, Ollama and other providers with your own keys, and keeps sessions, logs and usage stats on your machine. Built with MyGo and a web frontend.",
+		"zh-CN": "为 Antigravity App、IDE、CLI 和 VS Code 插件提供本地代理的桌面工具，纯本地运行，无遥测，没有中转服务器。它把多个 Google 账号放进账号池，撞限流时自动换号，也能用自带的 Key 接入 OpenAI、Anthropic、DeepSeek、Ollama 等模型，会话、日志和用量统计都留在本机。界面是由 MyGo 承载的 Web 前端。",
+		"zh-TW": "為 Antigravity App、IDE、CLI 和 VS Code 擴充功能提供本機代理的桌面工具，完全在本機執行，沒有遙測，也沒有中轉伺服器。它把多個 Google 帳號放進帳號池，遇到限流時自動換號，也能用自備的 Key 接入 OpenAI、Anthropic、DeepSeek、Ollama 等模型，對話、日誌和用量統計都留在本機。介面是由 MyGo 承載的 Web 前端。",
+		"ja": "Antigravity App・IDE・CLI・VS Code 拡張にローカルプロキシを提供するデスクトップツール。完全にローカルで動き、テレメトリも中継サーバーもありません。複数の Google アカウントをプールして制限に達すると自動で切り替えるほか、自前のキーで OpenAI、Anthropic、DeepSeek、Ollama などのモデルも使え、セッション・ログ・使用量は手元に残ります。UI は MyGo で動く Web フロントエンドです。",
+		"ko": "Antigravity App, IDE, CLI, VS Code 확장에 로컬 프록시를 제공하는 데스크톱 도구로, 원격 측정도 중계 서버도 없이 로컬에서만 동작합니다. 여러 Google 계정을 풀로 묶어 한도에 걸리면 자동으로 전환하고, 자체 키로 OpenAI, Anthropic, DeepSeek, Ollama 등 모델을 연결하며, 세션·로그·사용량은 내 컴퓨터에 남습니다. UI는 MyGo로 구동되는 웹 프런트엔드입니다."
+	},
+	"icon": {
+		"file": "antigravity-studio.webp"
+	},
+	"screenshot": "antigravity-studio.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
