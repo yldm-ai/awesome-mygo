@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "zfm",
+	"name": "ZFM",
+	"author": "helloxz",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://zfm.xphub.dev",
+	"repo": "helloxz/zfm",
+	"summary": {
+		"en": "A native file manager with tabs, split panes, an image viewer, a text editor and audio playback.",
+		"zh-CN": "原生桌面文件管理器，支持多标签、左右分栏，内置图片查看、文本编辑与音频播放。",
+		"zh-TW": "原生桌面檔案管理器，支援多分頁、左右分欄，內建圖片檢視、文字編輯與音訊播放。",
+		"ja": "タブと左右分割に対応したネイティブなファイルマネージャー。画像表示、テキスト編集、音声再生も内蔵。",
+		"ko": "탭과 좌우 분할을 지원하는 네이티브 파일 관리자. 이미지 보기, 텍스트 편집, 오디오 재생 내장."
+	},
+	"description": {
+		"en": "A file manager for macOS 13+, Windows 10/11 and Linux, drawn on the GPU by MyGo's native UI with no Electron and no WebView. It browses folders in tabs and side-by-side panes, in list or grid views, and has a built-in image viewer, a text editor with Markdown preview and audio playback. On macOS it reads text in images offline with Vision and can open folders in place of Finder.",
+		"zh-CN": "支持 macOS 13+、Windows 10/11 与 Linux 的文件管理器，由 MyGo 原生 UI 通过 GPU 直接绘制，没有 Electron，也没有 WebView。支持多标签与左右分栏，有列表与网格视图，内置图片查看器、带 Markdown 预览的文本编辑器和音频播放。在 macOS 上可借助系统 Vision 框架离线识别图片文字，并可代替访达打开文件夹。",
+		"zh-TW": "支援 macOS 13+、Windows 10/11 與 Linux 的檔案管理器，由 MyGo 原生 UI 透過 GPU 直接繪製，沒有 Electron，也沒有 WebView。支援多分頁與左右分欄，有清單與格狀檢視，內建圖片檢視器、附 Markdown 預覽的文字編輯器和音訊播放。在 macOS 上可透過系統 Vision 框架離線辨識圖片文字，並可取代 Finder 開啟資料夾。",
+		"ja": "MyGo のネイティブ UI で GPU から直接描画する、macOS 13 以降・Windows 10/11・Linux 向けのファイルマネージャー。Electron も WebView もありません。タブと左右分割、リストとグリッド表示に対応し、画像ビューアー、Markdown プレビュー付きのテキストエディター、音声再生を内蔵しています。macOS では Vision で画像の文字をオフライン認識でき、Finder の代わりにフォルダーを開くこともできます。",
+		"ko": "MyGo의 네이티브 UI로 GPU에서 직접 그리는 macOS 13 이상, Windows 10/11, Linux용 파일 관리자로, Electron도 WebView도 없습니다. 탭과 좌우 분할, 목록·그리드 보기를 지원하고 이미지 뷰어, Markdown 미리보기가 있는 텍스트 편집기, 오디오 재생을 내장했습니다. macOS에서는 Vision으로 이미지 속 글자를 오프라인으로 인식하고, Finder 대신 폴더를 열 수 있습니다."
+	},
+	"icon": {
+		"file": "zfm.webp"
+	},
+	"screenshot": "zfm.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
