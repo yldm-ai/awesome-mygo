@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "yesplaymusic",
+	"name": "YesPlayMusic",
+	"author": "qier222",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://yesplaymusic.0xtangerine.com",
+	"repo": "qier222/YesPlayMusic",
+	"summary": {
+		"en": "A desktop music player for local music, with plugins for media servers such as Jellyfin and Plex.",
+		"zh-CN": "播放本地音乐的桌面播放器，可用插件接入 Jellyfin、Plex 等媒体服务器。",
+		"zh-TW": "播放本機音樂的桌面播放器，可用外掛連接 Jellyfin、Plex 等媒體伺服器。",
+		"ja": "ローカル音楽のデスクトッププレーヤー。Jellyfin や Plex などのサーバーにもプラグインで対応。",
+		"ko": "로컬 음악용 데스크톱 플레이어. 플러그인으로 Jellyfin, Plex 등 미디어 서버도 지원."
+	},
+	"description": {
+		"en": "A desktop music player for macOS, Windows and Linux, rewritten in Go with MyGo's native UI. It plays local music with gapless playback, ReplayGain and a 10-band equalizer, and has no online service of its own: sandboxed plugins add Emby, Jellyfin, Plex, Subsonic and WebDAV servers. A built-in MCP server lets AI agents play music for you.",
+		"zh-CN": "用 Go 重写、由 MyGo 原生 UI 绘制的桌面音乐播放器，支持 macOS、Windows 与 Linux。它播放本地音乐，支持无缝播放、ReplayGain 和 10 段均衡器；本身不带在线音乐服务，Emby、Jellyfin、Plex、Subsonic 与 WebDAV 服务器都通过沙盒中的插件接入。内置的 MCP 服务器可让 AI 智能体代为播放音乐。",
+		"zh-TW": "用 Go 重寫、由 MyGo 原生 UI 繪製的桌面音樂播放器，支援 macOS、Windows 與 Linux。它播放本機音樂，支援無縫播放、ReplayGain 和 10 段等化器；本身不帶線上音樂服務，Emby、Jellyfin、Plex、Subsonic 與 WebDAV 伺服器都透過沙盒中的外掛連接。內建的 MCP 伺服器可讓 AI 代理代為播放音樂。",
+		"ja": "Go で書き直され、MyGo のネイティブ UI で描かれた macOS・Windows・Linux 向けのデスクトップ音楽プレーヤー。ローカルの音楽をギャップレス再生、ReplayGain、10 バンドイコライザーで再生します。オンライン音楽サービスは内蔵せず、Emby・Jellyfin・Plex・Subsonic・WebDAV のサーバーにはサンドボックスで動くプラグインで接続します。内蔵の MCP サーバーを使えば、AI エージェントに再生を任せられます。",
+		"ko": "Go로 새로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 데스크톱 음악 플레이어입니다. 로컬 음악을 갭리스 재생, ReplayGain, 10밴드 이퀄라이저로 재생하며, 자체 온라인 음악 서비스는 없고 Emby, Jellyfin, Plex, Subsonic, WebDAV 서버는 샌드박스에서 실행되는 플러그인으로 연결합니다. 내장 MCP 서버로 AI 에이전트가 대신 음악을 틀 수 있습니다."
+	},
+	"icon": {
+		"file": "yesplaymusic.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "yesplaymusic.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
