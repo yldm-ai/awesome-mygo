@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dive-makeup",
+	"name": "Dive Makeup",
+	"author": "web-casa",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://dive.makeup",
+	"repo": "web-casa/divemakeup",
+	"summary": {
+		"en": "A voice desktop tutor that marks up your screen as it guides you and can operate apps for you.",
+		"zh-CN": "实时语音桌面导师：在屏幕上圈出要点一步步指导，也可以代你操作应用。",
+		"zh-TW": "即時語音桌面導師：在螢幕上圈出重點一步步引導，也能代你操作應用程式。",
+		"ja": "画面に印を付けながら音声で操作を教え、必要ならアプリも代わりに操作するデスクトップ講師。",
+		"ko": "화면에 표시하며 음성으로 사용법을 알려 주고, 원하면 앱을 대신 조작하는 데스크톱 튜터."
+	},
+	"description": {
+		"en": "A desktop tutor for macOS, Windows and Linux, written in Go and drawn with MyGo's native GPU UI, with no Electron or WebView. It guides you by voice and marks on screen what to click; it starts read-only, and on macOS and Windows it can also operate apps, asking first before risky steps. It works with your own keys for Qwen Omni, Gemini Live or OpenAI Realtime, local Ollama or LM Studio, and MCP.",
+		"zh-CN": "适用于 macOS、Windows 与 Linux 的桌面导师，用 Go 编写、由 MyGo 原生 GPU UI 绘制，不含 Electron 或 WebView。它用语音一步步指导，并在屏幕上标出该点哪里；默认只读，在 macOS 与 Windows 上也能代你操作应用，风险操作前会先询问。模型可用自备密钥的 Qwen Omni、Gemini Live 等，或本地 Ollama、LM Studio，也支持 MCP。",
+		"zh-TW": "適用於 macOS、Windows 與 Linux 的桌面導師，用 Go 撰寫、由 MyGo 原生 GPU UI 繪製，不含 Electron 或 WebView。它以語音一步步引導，並在螢幕上標出該點哪裡；預設唯讀，在 macOS 與 Windows 上也能代你操作應用程式，風險操作前會先詢問。模型可用自備金鑰的 Qwen Omni、Gemini Live 等，或本機 Ollama、LM Studio，也支援 MCP。",
+		"ja": "macOS・Windows・Linux 向けのデスクトップ講師。Go で書かれ、MyGo のネイティブ GPU UI で描かれており、Electron も WebView も使いません。音声で手順を案内し、押す場所を画面に示します。初期状態は読み取り専用で、macOS と Windows ではアプリ操作も任せられ、危険な操作の前には確認します。モデルは自前キーの Qwen Omni や Gemini Live、ローカルの Ollama や LM Studio が使え、MCP にも対応します。",
+		"ko": "Go와 MyGo의 네이티브 GPU UI로 만든 macOS, Windows, Linux용 데스크톱 튜터로, Electron도 WebView도 없습니다. 음성으로 안내하며 누를 곳을 화면에 표시합니다. 기본은 읽기 전용이고 macOS와 Windows에서는 앱 조작도 맡길 수 있으며, 위험한 작업 전에는 묻습니다. 모델은 직접 키를 넣는 Qwen Omni, Gemini Live나 로컬 Ollama, LM Studio를 쓰고 MCP도 지원합니다."
+	},
+	"icon": {
+		"file": "dive-makeup.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "dive-makeup.webp",
+	"added": "2026-12-22T10:08:03Z"
+}
