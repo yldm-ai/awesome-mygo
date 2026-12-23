@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "github-downloader",
+	"name": "GitHub Downloader",
+	"author": "lifei6671",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/lifei6671/github-downloader",
+	"repo": "lifei6671/github-downloader",
+	"summary": {
+		"en": "Downloads GitHub release assets, sorts projects into categories and tracks new versions.",
+		"zh-CN": "下载 GitHub 发行版附件，按分类管理项目并跟踪新版本。",
+		"zh-TW": "下載 GitHub 發行版附件，依分類管理專案並追蹤新版本。",
+		"ja": "GitHub のリリースをダウンロードし、プロジェクトを分類して新バージョンを追跡。",
+		"ko": "GitHub 릴리스 파일을 내려받고, 프로젝트를 분류하며 새 버전을 추적합니다."
+	},
+	"description": {
+		"en": "A Windows and macOS app drawn with MyGo's native UI that queries a GitHub repository's releases, suggests the asset for your system and CPU architecture, and downloads it with resume and SHA-256 checks. Repositories you download from or import from your GitHub stars go into categories under My Apps, which shows which ones have a new version and can fetch matching files automatically.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 与 macOS 应用，可查询 GitHub 仓库的发行版，按系统和 CPU 架构推荐安装包，并以断点续传和 SHA-256 校验完成下载。下载过或从 GitHub 收藏导入的仓库会按分类放进「我的应用」，在这里能看到哪些项目有新版本，也可按规则自动下载对应文件。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 與 macOS 應用程式，可查詢 GitHub 儲存庫的發行版，依系統和 CPU 架構推薦安裝檔，並以續傳和 SHA-256 驗證完成下載。下載過或從 GitHub 星號匯入的儲存庫會分類放進「我的應用」，在這裡能看到哪些專案有新版本，也可依規則自動下載對應檔案。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows・macOS 向けアプリ。GitHub リポジトリのリリースを調べ、OS と CPU アーキテクチャに合うファイルを勧めて、レジューム対応と SHA-256 検証付きでダウンロードします。ダウンロードしたリポジトリや GitHub のスターから取り込んだリポジトリは「マイアプリ」に分類して並び、新しいバージョンのある項目がひと目でわかるほか、条件に合うファイルを自動でダウンロードすることもできます。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows·macOS 앱입니다. GitHub 저장소의 릴리스를 조회해 시스템과 CPU 아키텍처에 맞는 파일을 추천하고, 이어받기와 SHA-256 검증을 거쳐 내려받습니다. 내려받았거나 GitHub 스타에서 가져온 저장소는 '내 앱'에 분류되어 새 버전이 있는 프로젝트를 보여 주며, 규칙에 맞는 파일을 자동으로 내려받을 수도 있습니다."
+	},
+	"icon": {
+		"file": "github-downloader.webp"
+	},
+	"screenshot": "github-downloader.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
