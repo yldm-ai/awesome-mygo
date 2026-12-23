@@ -1,0 +1,25 @@
+{
+	"$schema": "../schema/ai.schema.json",
+	"slug": "mygo-render-skill",
+	"name": "mygo-render-skill",
+	"author": "egoist",
+	"summary": {
+		"en": "An agent skill for making videos and images in Go with MyGo's render plugin, with a starter project, seven templates and four preset styles.",
+		"zh-CN": "借助 MyGo 渲染插件用 Go 制作视频和图片的智能体技能，附起步项目、七种模板和四种预设风格。",
+		"zh-TW": "透過 MyGo 渲染外掛以 Go 製作影片與圖片的代理技能，附起始專案、七種範本和四種預設風格。",
+		"ja": "MyGo の render プラグインを使い、Go で動画や画像を作るためのエージェントスキル。雛形プロジェクト、7 種のテンプレート、4 種のプリセットスタイルを備えます。",
+		"ko": "MyGo의 렌더 플러그인으로 Go에서 동영상과 이미지를 만드는 에이전트 스킬입니다. 시작 프로젝트, 템플릿 7종, 프리셋 스타일 4종을 담았습니다."
+	},
+	"repo": "egoist/mygo-render-skill",
+	"url": "https://github.com/egoist/mygo-render-skill",
+	"type": "skill",
+	"install": "npx skills add egoist/mygo-render-skill",
+	"tags": [
+		"skill",
+		"video",
+		"render",
+		"agents"
+	],
+	"screenshot": "mygo-render-skill.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
