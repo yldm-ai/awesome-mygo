@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ucu",
+	"name": "UCU",
+	"author": "aha-duoduoduo",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/aha-duoduoduo/UCU",
+	"repo": "aha-duoduoduo/UCU",
+	"summary": {
+		"en": "A menu bar app and MCP server that lets coding agents use Mac and Windows apps in the background.",
+		"zh-CN": "菜单栏 MCP 服务器，让编程智能体在后台操作 Mac 与 Windows 应用。",
+		"zh-TW": "選單列 MCP 伺服器，讓編碼代理在背景操作 Mac 與 Windows 應用。",
+		"ja": "エージェントが Mac・Windows のアプリを裏で操作できるメニューバーの MCP サーバー。",
+		"ko": "코딩 에이전트가 Mac·Windows 앱을 백그라운드에서 조작하게 하는 MCP 서버."
+	},
+	"description": {
+		"en": "A menu bar and system tray app for Mac and Windows, written in Go, that runs as an MCP server so Claude Code, Codex, Cursor and other MCP clients can read, click, type and scroll in apps in the background without taking over your mouse. Every app and website needs your approval, kept in one list for all agents. The Mac build needs macOS 14 or later on Apple silicon.",
+		"zh-CN": "用 Go 编写的 Mac 与 Windows 菜单栏／系统托盘应用，以 MCP 服务器运行，让 Claude Code、Codex、Cursor 等 MCP 客户端在后台读取窗口、点击、输入和滚动，不占用你的鼠标。每个应用和网站都需你批准，所有智能体共用一份名单。Mac 版需要 Apple 芯片和 macOS 14 或更高版本。",
+		"zh-TW": "以 Go 撰寫的 Mac 與 Windows 選單列／系統匣應用程式，以 MCP 伺服器運作，讓 Claude Code、Codex、Cursor 等 MCP 用戶端在背景讀取視窗、點按、輸入與捲動，不佔用你的滑鼠。每個應用程式和網站都需經你核准，所有代理共用同一份清單。Mac 版需要 Apple 晶片與 macOS 14 以上版本。",
+		"ja": "Go で書かれた Mac・Windows 向けのメニューバー／システムトレイアプリで、MCP サーバーとして動き、Claude Code、Codex、Cursor などの MCP クライアントがマウスを奪わずにバックグラウンドでウィンドウを読み、クリック、入力、スクロールできるようにします。アプリやウェブサイトはそれぞれ承認が必要で、承認リストはすべてのエージェントで共通です。Mac 版は Apple シリコンと macOS 14 以降が必要です。",
+		"ko": "Go로 작성한 Mac·Windows용 메뉴 막대·시스템 트레이 앱으로, MCP 서버로 동작해 Claude Code, Codex, Cursor 등 MCP 클라이언트가 마우스를 빼앗지 않고 백그라운드에서 창을 읽고 클릭, 입력, 스크롤하게 합니다. 앱과 웹사이트마다 승인이 필요하며, 승인 목록은 모든 에이전트가 함께 씁니다. Mac 버전은 Apple 실리콘과 macOS 14 이상이 필요합니다."
+	},
+	"icon": {
+		"file": "ucu.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "ucu.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
