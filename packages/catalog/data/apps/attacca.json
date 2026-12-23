@@ -5,20 +5,30 @@
 	"author": "legibet",
 	"kind": "native",
 	"platforms": [
-		"mac",
+		"win",
 		"linux",
-		"win"
+		"mac"
 	],
 	"group": "media",
 	"url": "https://github.com/legibet/attacca",
 	"repo": "legibet/attacca",
 	"summary": {
-		"en": "A native desktop Navidrome client for classical music libraries, with work-grouped movements and gapless playback.",
-		"zh-CN": "Navidrome 原生桌面客户端，可按作曲家、演奏者和厂牌浏览曲库，按作品分组显示乐章并支持无缝播放，适合自建古典音乐库的听众。"
+		"en": "A native desktop Navidrome client built for classical music libraries.",
+		"zh-CN": "为古典音乐库打造的原生 Navidrome 桌面客户端。",
+		"zh-TW": "為古典音樂庫打造的原生 Navidrome 桌面用戶端。",
+		"ja": "クラシック音楽ライブラリ向けの、ネイティブな Navidrome デスクトップクライアント。",
+		"ko": "클래식 음악 라이브러리를 위한 네이티브 Navidrome 데스크톱 클라이언트."
 	},
 	"description": {
-		"en": "Attacca is a native Go desktop client for Navidrome built for classical music libraries, with no webview. Browse by composer, performer, genre, and label, view albums with movements grouped by work and performer roles, and listen with a built-in gapless audio engine, command palette, and concert-programme Now Playing view.",
-		"zh-CN": "Attacca 是面向古典音乐库的 Navidrome 原生桌面客户端，使用 MyGo 原生界面绘制，不含 WebView。支持按作曲家、演奏者、流派和厂牌浏览曲库，在专辑页和播放队列中按作品分组显示乐章与演出阵容，内置无缝音频播放引擎、命令面板和节目单样式的正在播放界面。"
+		"en": "A desktop client for Navidrome built for classical music libraries, drawn with MyGo's native UI and using no webview. Its album view groups movements under their works and shows performer roles and sleeve metadata. Releases are unsigned packages for macOS, Linux (.deb, .rpm or a tarball with an install script) and Windows.",
+		"zh-CN": "为古典音乐库打造的 Navidrome 桌面客户端，由 MyGo 原生 UI 绘制，不使用 WebView。专辑页会把乐章按所属作品分组，并显示演奏者的角色和唱片封套信息。发布包未签名，提供 macOS、Linux（.deb、.rpm 或附安装脚本的 tarball）和 Windows 版本。",
+		"zh-TW": "為古典音樂庫打造的 Navidrome 桌面用戶端，由 MyGo 原生 UI 繪製，不使用 WebView。專輯頁會把樂章依所屬作品分組，並顯示演奏者的角色和唱片封套資訊。發行套件未簽署，提供 macOS、Linux（.deb、.rpm 或附安裝腳本的 tarball）與 Windows 版本。",
+		"ja": "クラシック音楽ライブラリのために作られた Navidrome のデスクトップクライアント。MyGo のネイティブ UI で描かれ、Web ビューは使いません。アルバム画面では楽章を作品ごとにまとめ、演奏者の役割やジャケットの情報も表示します。リリースは署名なしのパッケージで、macOS、Linux（.deb、.rpm、またはインストールスクリプト付きの tarball）、Windows 向けに配布されています。",
+		"ko": "클래식 음악 라이브러리를 위해 만든 Navidrome 데스크톱 클라이언트로, MyGo의 네이티브 UI로 그리며 웹뷰를 쓰지 않습니다. 앨범 화면에서는 악장을 작품별로 묶고 연주자의 역할과 음반 정보도 보여 줍니다. 릴리스는 서명되지 않은 패키지로 macOS, Linux(.deb, .rpm 또는 설치 스크립트가 든 tarball), Windows용으로 제공됩니다."
 	},
+	"icon": {
+		"file": "attacca.webp"
+	},
+	"screenshot": "attacca.webp",
 	"added": "2026-12-23T13:55:26Z"
 }
