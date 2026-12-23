@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "mygo-tailwind",
+	"name": "mygo-tailwind",
+	"mark": "my",
+	"official": false,
+	"surface": "web",
+	"tags": [],
+	"docs": "https://github.com/Lotus0614/mygo-tailwind",
+	"summary": {
+		"en": "Tailwind CSS-style utility classes for MyGo native Go UI — native states, transitions, and extensible Go syntax, with no"
+	},
+	"added": "2026-12-23T08:42:39Z"
+}
