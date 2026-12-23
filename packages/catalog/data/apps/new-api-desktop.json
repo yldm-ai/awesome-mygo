@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "new-api-desktop",
+	"name": "New API Desktop",
+	"author": "MisonL",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/MisonL/new-api",
+	"repo": "MisonL/new-api",
+	"summary": {
+		"en": "Desktop client for new-api, a self-hosted LLM API gateway for OpenAI, Claude, Gemini and more.",
+		"zh-CN": "自托管大模型 API 网关 new-api 的桌面客户端，内置服务端。",
+		"zh-TW": "自架大型語言模型 API 閘道 new-api 的桌面用戶端，內建伺服器。",
+		"ja": "セルフホスト型 LLM API ゲートウェイ new-api のデスクトップ版。サーバーを内蔵。",
+		"ko": "자체 호스팅 LLM API 게이트웨이 new-api의 데스크톱 클라이언트, 서버 내장."
+	},
+	"description": {
+		"en": "The desktop build of new-api, a self-hosted gateway that puts OpenAI, Claude, Gemini and other upstream channels behind one OpenAI-compatible API with unified auth, billing, rate limits and logs. The MyGo client is built on a web frontend, runs the bundled server as a sidecar with its own data directory and ships signed auto-updates; the server alone is deployed with Docker or standalone binaries.",
+		"zh-CN": "new-api 的桌面版。new-api 是可自托管的大模型 API 网关，把 OpenAI、Claude、Gemini 等上游渠道汇聚为一套兼容 OpenAI 的 API，统一鉴权、计费、限流与日志。桌面客户端由 MyGo 基于 Web 前端构建，内置服务端 sidecar 与独立数据目录，支持签名自动更新；服务端本身另以 Docker 和独立二进制发布。",
+		"zh-TW": "new-api 的桌面版。new-api 是可自行架設的大型語言模型 API 閘道，把 OpenAI、Claude、Gemini 等上游管道整合為一套相容 OpenAI 的 API，統一驗證、計費、限流與日誌。桌面用戶端由 MyGo 以 Web 前端打造，內建伺服器 sidecar 與獨立資料目錄，支援簽章自動更新；伺服器本身另以 Docker 與獨立執行檔發行。",
+		"ja": "new-api のデスクトップ版です。new-api は OpenAI、Claude、Gemini などの上流チャネルを OpenAI 互換の API ひとつにまとめ、認証、課金、レート制限、ログを一元管理するセルフホスト型の LLM API ゲートウェイです。デスクトップクライアントは MyGo と Web フロントエンドで作られ、サーバーをサイドカーとして独自のデータディレクトリで動かし、署名付きの自動更新に対応します。サーバー単体は Docker やスタンドアロンバイナリで配布されています。",
+		"ko": "new-api의 데스크톱 버전입니다. new-api는 OpenAI, Claude, Gemini 등 업스트림 채널을 OpenAI 호환 API 하나로 묶고 인증, 과금, 속도 제한, 로그를 한곳에서 관리하는 자체 호스팅 LLM API 게이트웨이입니다. 데스크톱 클라이언트는 MyGo와 웹 프런트엔드로 만들어졌으며, 서버를 사이드카로 별도 데이터 디렉터리에서 실행하고 서명된 자동 업데이트를 지원합니다. 서버 단독으로는 Docker나 독립 실행 바이너리로 배포됩니다."
+	},
+	"icon": {
+		"file": "new-api-desktop.webp"
+	},
+	"screenshot": "new-api-desktop.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
