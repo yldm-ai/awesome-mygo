@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "mygo-tsx",
+	"name": "mygo-tsx",
+	"mark": "my",
+	"official": false,
+	"surface": "native",
+	"import": "github.com/egoist/mygo-tsx",
+	"tags": [
+		"typescript",
+		"tsx",
+		"native-ui",
+		"bindings"
+	],
+	"docs": "https://github.com/egoist/mygo-tsx",
+	"summary": {
+		"en": "Write MyGo native UI apps in TypeScript and TSX, run on moejs, a pure-Go JavaScript/TypeScript bytecode VM, and drive MyGo's UI directly with no webview, virtual DOM, Node or cgo. Signals and Go services are shared between Go and TSX, with hot reload in development and precompiled bytecode for builds.",
+		"zh-CN": "用 TypeScript 和 TSX 编写 MyGo 原生 UI 应用，运行在纯 Go 的 JavaScript/TypeScript 字节码虚拟机 moejs 上，直接驱动 MyGo 的 UI，无需 webview、虚拟 DOM、Node 或 cgo。Go 与 TSX 共享信号和 Go 服务，开发时热重载，构建时预编译为字节码。",
+		"zh-TW": "以 TypeScript 和 TSX 撰寫 MyGo 原生 UI 應用程式，執行於純 Go 的 JavaScript/TypeScript 位元組碼虛擬機 moejs，直接驅動 MyGo 的 UI，不需 webview、虛擬 DOM、Node 或 cgo。Go 與 TSX 共用訊號和 Go 服務，開發時熱重載，建置時預先編譯為位元組碼。",
+		"ja": "MyGo のネイティブ UI アプリを TypeScript と TSX で書けるプラグイン。純 Go の JavaScript/TypeScript バイトコード VM である moejs 上で動作し、webview、仮想 DOM、Node、cgo なしで MyGo の UI を直接操作します。シグナルや Go のサービスを Go と TSX の間で共有でき、開発中はホットリロード、ビルド時はバイトコードを事前コンパイルします。",
+		"ko": "MyGo 네이티브 UI 앱을 TypeScript와 TSX로 작성하는 플러그인입니다. 순수 Go JavaScript/TypeScript 바이트코드 VM인 moejs에서 실행되며 webview, 가상 DOM, Node, cgo 없이 MyGo UI를 직접 구동합니다. 시그널과 Go 서비스를 Go와 TSX가 함께 쓰고, 개발 중에는 핫 리로드를, 빌드 시에는 미리 컴파일한 바이트코드를 사용합니다."
+	},
+	"added": "2026-12-23T08:56:41Z"
+}
