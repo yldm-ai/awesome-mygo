@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "opentodo",
+	"name": "OpenTodo",
+	"author": "kadaliao",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"android"
+	],
+	"group": "notes",
+	"url": "https://kadaliao.github.io/opentodo/",
+	"repo": "kadaliao/opentodo",
+	"summary": {
+		"en": "A local-first to-do list with calendar and reminders for Windows, Linux and Android.",
+		"zh-CN": "本地优先的待办清单，带日历和提醒，适用于 Windows、Linux、Android。",
+		"zh-TW": "本地優先的待辦清單，附行事曆和提醒，適用於 Windows、Linux、Android。",
+		"ja": "ローカルファーストの ToDo リスト。カレンダーと通知付き、Windows・Linux・Android 版。",
+		"ko": "달력과 알림을 갖춘 로컬 우선 할 일 목록. Windows, Linux, Android용."
+	},
+	"description": {
+		"en": "The Windows, Linux and Android client of OpenTodo, written in Go with MyGo's native UI; the macOS and iOS apps are built separately in Swift. A local-first to-do list with smart lists, kanban, repeating tasks, reminders, a calendar with lunar dates and holidays, and quick add that parses Chinese dates. It works offline and syncs through a Go server you can host yourself.",
+		"zh-CN": "OpenTodo 的 Windows、Linux 与 Android 客户端，用 Go 编写、由 MyGo 原生 UI 绘制；macOS 与 iOS 版是另用 Swift 开发的原生应用。这是一款本地优先的待办清单，有智能清单、看板、重复任务和提醒，日历标出农历和节假日，快速添加能识别中文日期。断网也能用，联网后通过可自行部署的 Go 同步服务同步。",
+		"zh-TW": "OpenTodo 的 Windows、Linux 與 Android 用戶端，以 Go 撰寫、由 MyGo 原生 UI 繪製；macOS 與 iOS 版則是另以 Swift 開發的原生 App。這是一款本地優先的待辦清單，有智慧清單、看板、重複任務和提醒，行事曆標示農曆與節假日，快速新增能辨識中文日期。離線也能用，連網後透過可自行架設的 Go 同步服務同步。",
+		"ja": "OpenTodo の Windows・Linux・Android 版クライアントで、Go で書かれ、MyGo のネイティブ UI で描かれています。macOS 版と iOS 版は Swift で別に作られています。ローカルファーストの ToDo リストで、スマートリスト、かんばん、繰り返しタスク、リマインダー、旧暦や祝日を表示するカレンダーを備え、クイック追加は中国語の日付表現を読み取ります。オフラインでも使え、自分で立てられる Go 製の同期サーバーで同期します。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 OpenTodo의 Windows, Linux, Android 클라이언트이며, macOS와 iOS 버전은 Swift로 따로 만듭니다. 스마트 목록, 칸반, 반복 작업, 알림, 음력과 공휴일을 표시하는 달력을 갖춘 로컬 우선 할 일 목록으로, 빠른 추가는 중국어 날짜 표현을 알아듣습니다. 오프라인에서도 쓸 수 있고, 직접 운영할 수 있는 Go 동기화 서버로 동기화합니다."
+	},
+	"icon": {
+		"file": "opentodo.webp"
+	},
+	"screenshot": "opentodo.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
