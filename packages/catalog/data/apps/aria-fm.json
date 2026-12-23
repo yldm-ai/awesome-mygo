@@ -12,11 +12,15 @@
 	"category": "MultimediaApplication",
 	"group": "media",
 	"url": "https://aria.fm",
+	"repo": "kaylincoded/aria.fm",
 	"summary": {
 		"en": "A native Spotify desktop client: MyGo's native UI, the player core and librespot in one Go executable."
 	},
 	"description": {
 		"en": "A Spotify desktop client written in Go and drawn with MyGo's native UI, with builds for Windows, macOS and Linux. The UI, the player core and librespot run in a single process, so play, pause and seek skip the Web API and respond in tens of milliseconds. It has your library, search, the queue, artist and album pages, radio and synced lyrics."
+	},
+	"icon": {
+		"file": "aria-fm.webp"
 	},
 	"screenshot": "aria-fm.webp",
 	"added": "2026-12-19T05:34:35Z"
