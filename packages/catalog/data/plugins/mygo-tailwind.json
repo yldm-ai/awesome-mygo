@@ -4,11 +4,20 @@
 	"name": "mygo-tailwind",
 	"mark": "my",
 	"official": false,
-	"surface": "web",
-	"tags": [],
+	"surface": "native",
+	"tags": [
+		"styling",
+		"tailwind",
+		"utility-classes",
+		"animation"
+	],
 	"docs": "https://github.com/Lotus0614/mygo-tailwind",
 	"summary": {
-		"en": "Tailwind CSS-style utility classes for MyGo native Go UI — native states, transitions, and extensible Go syntax, with no"
+		"en": "Tailwind CSS-style utility classes for MyGo's native UI, compiled into native style attributes with no WebView or CSS parser: layout, spacing, colors, typography, transforms, state variants such as hover and dark, and transitions run by MyGo's animation engine, with custom themes and registrable utilities.",
+		"zh-CN": "面向 MyGo 原生 UI 的 Tailwind CSS 风格工具类，不用 WebView 和 CSS 解析器，直接把类名编译成原生样式属性：支持布局、间距、颜色、排版、变换，hover、dark 等状态变体，以及由 MyGo 动画引擎驱动的过渡，并可自定义主题、注册自己的工具类。",
+		"zh-TW": "面向 MyGo 原生 UI 的 Tailwind CSS 風格工具類別，不用 WebView 與 CSS 解析器，直接將類別名稱編譯為原生樣式屬性：支援版面、間距、色彩、文字排版、變形，hover、dark 等狀態變體，以及由 MyGo 動畫引擎驅動的轉場，並可自訂主題、註冊自己的工具類別。",
+		"ja": "MyGo ネイティブ UI 向けの Tailwind CSS 風ユーティリティクラス。WebView も CSS パーサーも使わず、クラス名をネイティブのスタイル属性にコンパイルします。レイアウト、余白、色、タイポグラフィ、変形、hover や dark などの状態バリアント、MyGo のアニメーションエンジンによるトランジションに対応し、テーマの変更や独自ユーティリティの登録もできます。",
+		"ko": "MyGo 네이티브 UI용 Tailwind CSS 스타일 유틸리티 클래스입니다. WebView나 CSS 파서 없이 클래스 이름을 네이티브 스타일 속성으로 컴파일하며, 레이아웃, 여백, 색상, 타이포그래피, 변형, hover와 dark 같은 상태 변형, MyGo 애니메이션 엔진으로 동작하는 트랜지션을 지원합니다. 테마를 바꾸고 사용자 정의 유틸리티를 등록할 수도 있습니다."
 	},
 	"added": "2026-12-23T08:42:39Z"
 }
