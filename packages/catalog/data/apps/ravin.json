@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ravin",
+	"name": "Ravin",
+	"author": "amirrezasalimi",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/amirrezasalimi/ravin",
+	"repo": "amirrezasalimi/ravin",
+	"summary": {
+		"en": "A native desktop client for coding agents over the Agent Client Protocol, starting with OpenCode.",
+		"zh-CN": "基于 ACP 的原生桌面编程智能体客户端，首先支持 OpenCode。",
+		"zh-TW": "基於 ACP 的原生桌面 AI 程式代理用戶端，首先支援 OpenCode。",
+		"ja": "ACP でコーディングエージェントを動かすネイティブなデスクトップアプリ。初対応は OpenCode。",
+		"ko": "ACP로 코딩 에이전트를 다루는 네이티브 데스크톱 클라이언트. 첫 지원 에이전트는 OpenCode."
+	},
+	"description": {
+		"en": "A desktop client for coding agents over the Agent Client Protocol, drawn with MyGo's native UI, with OpenCode as the first supported agent. Chats sit in project tabs with streaming Markdown and tool calls, beside a file viewer and terminals, including persistent tmux sessions over SSH that other devices can join. Lua plugins extend the interface, and tools can be exposed over MCP.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的编程智能体桌面客户端，基于 Agent Client Protocol，首个支持的智能体是 OpenCode。聊天按项目分标签，流式显示 Markdown 并可查看工具调用，旁边能打开文件查看器和终端，其中包括经 SSH 连接、其他设备也能加入的 tmux 持久会话。界面可用 Lua 插件扩展，也能通过 MCP 提供工具。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 AI 程式代理桌面用戶端，基於 Agent Client Protocol，第一個支援的代理是 OpenCode。對話依專案分頁，以串流方式顯示 Markdown 並可檢視工具呼叫，旁邊能開啟檔案檢視器與終端機，其中包括透過 SSH 連線、其他裝置也能加入的 tmux 持久工作階段。介面可用 Lua 外掛擴充，也能透過 MCP 提供工具。",
+		"ja": "MyGo のネイティブ UI で描かれた、Agent Client Protocol で動くコーディングエージェント向けのデスクトップクライアント。最初に対応したエージェントは OpenCode です。チャットはプロジェクトごとのタブに並び、Markdown をストリーミング表示してツール呼び出しも確認でき、横にファイルビューアーやターミナルを開けます。SSH 越しの tmux による永続セッションには他の端末からも参加できます。Lua プラグインで画面を拡張でき、MCP でツールを公開することもできます。",
+		"ko": "MyGo의 네이티브 UI로 그린, Agent Client Protocol 기반 코딩 에이전트용 데스크톱 클라이언트입니다. 처음 지원하는 에이전트는 OpenCode입니다. 채팅은 프로젝트별 탭에 모이고 Markdown을 스트리밍으로 보여 주며 도구 호출도 살펴볼 수 있고, 옆에 파일 뷰어와 터미널을 열 수 있습니다. SSH를 거친 tmux 영구 세션에는 다른 기기에서도 참여할 수 있습니다. Lua 플러그인으로 화면을 확장하고 MCP로 도구를 노출할 수 있습니다."
+	},
+	"icon": {
+		"file": "ravin.webp"
+	},
+	"screenshot": "ravin.webp",
+	"added": "2026-12-23T08:56:41Z"
+}
