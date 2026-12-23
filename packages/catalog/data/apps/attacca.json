@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "attacca",
+	"name": "Attacca",
+	"author": "legibet",
+	"kind": "native",
+	"platforms": [
+		"mac",
+		"linux",
+		"win"
+	],
+	"group": "media",
+	"url": "https://github.com/legibet/attacca",
+	"repo": "legibet/attacca",
+	"summary": {
+		"en": "A native desktop Navidrome client for classical music libraries, with work-grouped movements and gapless playback.",
+		"zh-CN": "Navidrome 原生桌面客户端，可按作曲家、演奏者和厂牌浏览曲库，按作品分组显示乐章并支持无缝播放，适合自建古典音乐库的听众。"
+	},
+	"description": {
+		"en": "Attacca is a native Go desktop client for Navidrome built for classical music libraries, with no webview. Browse by composer, performer, genre, and label, view albums with movements grouped by work and performer roles, and listen with a built-in gapless audio engine, command palette, and concert-programme Now Playing view.",
+		"zh-CN": "Attacca 是面向古典音乐库的 Navidrome 原生桌面客户端，使用 MyGo 原生界面绘制，不含 WebView。支持按作曲家、演奏者、流派和厂牌浏览曲库，在专辑页和播放队列中按作品分组显示乐章与演出阵容，内置无缝音频播放引擎、命令面板和节目单样式的正在播放界面。"
+	},
+	"added": "2026-12-23T13:55:26Z"
+}
