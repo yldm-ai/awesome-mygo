@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "am-tagger",
+	"name": "AM_Tagger",
+	"author": "runoobjerry",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/runoobjerry/AM_Tagger",
+	"repo": "runoobjerry/AM_Tagger",
+	"summary": {
+		"en": "一款本地 Apple Music 专辑元数据与歌词刮削程序。更多功能和音频文件支持正在开发中。"
+	},
+	"description": {
+		"en": "一款本地 Apple Music 专辑元数据与歌词刮削程序。更多功能和音频文件支持正在开发中。"
+	},
+	"added": "2026-12-24T14:59:06Z"
+}
