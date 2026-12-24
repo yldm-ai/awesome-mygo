@@ -28,9 +28,6 @@
 	"icon": {
 		"file": "ucu.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "ucu.webp",
 	"added": "2026-12-23T08:56:41Z"
 }
