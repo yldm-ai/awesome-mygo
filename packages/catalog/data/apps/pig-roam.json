@@ -3,37 +3,32 @@
 	"slug": "pig-roam",
 	"name": "PiG Roam",
 	"author": "Pi-in-Go",
-	"kind": "native",
+	"kind": "web",
 	"platforms": [
 		"win",
 		"linux",
-		"mac",
-		"android",
-		"ios"
+		"mac"
 	],
 	"group": "agents",
-	"url": "https://pi-in-go.dev",
+	"url": "https://pi-in-go.dev/roam/",
 	"repo": "Pi-in-Go/PiG",
 	"summary": {
-		"en": "A desktop and mobile client that connects to a PiG coding agent server on your local network.",
-		"zh-CN": "连接局域网内 PiG 编程智能体服务器的桌面与移动客户端。",
-		"zh-TW": "連線到區域網路內 PiG 程式設計代理伺服器的桌面與行動用戶端。",
-		"ja": "ローカルネットワーク上の PiG コーディングエージェントのサーバーにつなぐクライアント。",
-		"ko": "로컬 네트워크의 PiG 코딩 에이전트 서버에 연결하는 클라이언트."
+		"en": "A desktop window for the PiG coding agent, with your sessions, files and terminals together.",
+		"zh-CN": "PiG 编程智能体的桌面窗口，把会话、文件和终端放在一起。",
+		"zh-TW": "PiG 程式設計代理的桌面視窗，把工作階段、檔案和終端機放在一起。",
+		"ja": "PiG コーディングエージェントのセッション、ファイル、端末をまとめるデスクトップアプリ。",
+		"ko": "PiG 코딩 에이전트의 세션, 파일, 터미널을 한데 모은 데스크톱 앱."
 	},
 	"description": {
-		"en": "A desktop and mobile client for PiG, the Go rebuild of the Pi coding agent, drawn with MyGo's native UI. It connects to a PiG Roam server that you choose on your local network. MyGo builds only this client; PiG itself is a terminal coding agent shipped as a separate command-line binary from the same repository.",
-		"zh-CN": "为 PiG（用 Go 重写的 Pi 编程智能体）打造的桌面与移动客户端，由 MyGo 原生 UI 绘制。它连接你在局域网中选定的 PiG Roam 服务器。MyGo 只构建这个客户端，PiG 本身是终端里的编程智能体，以独立的命令行程序从同一仓库发布。",
-		"zh-TW": "為 PiG（以 Go 重寫的 Pi 程式設計代理）打造的桌面與行動用戶端，由 MyGo 原生 UI 繪製。它會連線到你在區域網路中選定的 PiG Roam 伺服器。MyGo 只建置這個用戶端，PiG 本身是終端機裡的程式設計代理，以獨立的命令列程式從同一個儲存庫發布。",
-		"ja": "Pi コーディングエージェントを Go で作り直した PiG のための、デスクトップとモバイル向けクライアント。MyGo のネイティブ UI で描かれています。ローカルネットワーク上で自分が選んだ PiG Roam サーバーに接続します。MyGo でビルドされるのはこのクライアントだけで、PiG 本体は同じリポジトリから別のコマンドラインバイナリとして配布されるターミナル用エージェントです。",
-		"ko": "Pi 코딩 에이전트를 Go로 다시 만든 PiG를 위한 데스크톱·모바일 클라이언트로, MyGo의 네이티브 UI로 그렸습니다. 로컬 네트워크에서 직접 고른 PiG Roam 서버에 연결합니다. MyGo로 빌드하는 것은 이 클라이언트뿐이며, PiG 본체는 같은 저장소에서 별도의 명령줄 바이너리로 배포되는 터미널용 에이전트입니다."
+		"en": "The desktop app of PiG Roam, a web interface for PiG, the Go rebuild of the Pi coding agent. It keeps your agent sessions, project files and terminals in one window, and the same sessions open in a browser or on a phone on your network. MyGo builds the desktop window around the web interface; the PiG Roam server and the pig command-line agent are separate programs in the same repository.",
+		"zh-CN": "PiG Roam 的桌面版。PiG 是用 Go 重写的 Pi 编程智能体，PiG Roam 是它的 Web 界面，把智能体会话、项目文件和终端集中在一个窗口里，同样的会话也能在浏览器或同一网络的手机上打开。MyGo 为这个 Web 界面构建桌面窗口，PiG Roam 服务器和 pig 命令行智能体是同一仓库中的独立程序。",
+		"zh-TW": "PiG Roam 的桌面版。PiG 是以 Go 重寫的 Pi 程式設計代理，PiG Roam 是它的 Web 介面，把代理工作階段、專案檔案和終端機集中在一個視窗裡，同樣的工作階段也能在瀏覽器或同一網路的手機上開啟。MyGo 為這個 Web 介面建置桌面視窗，PiG Roam 伺服器和 pig 命令列代理是同一個儲存庫中的獨立程式。",
+		"ja": "PiG Roam のデスクトップアプリ。PiG は Pi コーディングエージェントを Go で作り直したもので、PiG Roam はその Web インターフェースです。エージェントのセッション、プロジェクトのファイル、端末をひとつのウィンドウにまとめ、同じセッションをブラウザや同じネットワークのスマートフォンからも開けます。MyGo はこの Web インターフェースを表示するデスクトップウィンドウに使われ、PiG Roam サーバーと pig コマンドは同じリポジトリの別プログラムです。",
+		"ko": "PiG Roam의 데스크톱 앱입니다. PiG는 Pi 코딩 에이전트를 Go로 다시 만든 것이고, PiG Roam은 그 웹 인터페이스입니다. 에이전트 세션, 프로젝트 파일, 터미널을 한 창에 모아 주며, 같은 세션을 브라우저나 같은 네트워크의 휴대폰에서도 열 수 있습니다. MyGo는 이 웹 인터페이스를 띄우는 데스크톱 창을 만드는 데 쓰이고, PiG Roam 서버와 pig 명령줄 에이전트는 같은 저장소의 별도 프로그램입니다."
 	},
 	"icon": {
 		"file": "pig-roam.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "pig-roam.webp",
 	"added": "2026-12-22T10:08:03Z"
 }
