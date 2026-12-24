@@ -1,0 +1,38 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pilothouse",
+	"name": "Pilothouse",
+	"author": "zkeq",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"mac",
+		"android",
+		"ios"
+	],
+	"group": "dev",
+	"url": "https://server.dev-tool.cool",
+	"repo": "zkeq/Pilothouse",
+	"summary": {
+		"en": "Self-hosted AI ops dashboard client: service status, traffic and alerts by project.",
+		"zh-CN": "自托管 AI 运维看板 Pilothouse 的客户端，按项目查看服务状态、流量和告警。",
+		"zh-TW": "自架 AI 維運看板 Pilothouse 的用戶端，依專案查看服務狀態、流量與告警。",
+		"ja": "セルフホスト型 AI 運用ダッシュボードのクライアント。稼働状況・流量・アラートをプロジェクト別に表示。",
+		"ko": "셀프 호스팅 AI 운영 대시보드 클라이언트. 프로젝트별 서비스 상태, 트래픽, 알림을 표시합니다."
+	},
+	"description": {
+		"en": "Desktop client for Pilothouse, a self-hosted AI ops dashboard that puts each project's frontend, CDN, backend and database on one map with their status, traffic and alerts, and lets you ask a built-in agent when something fails. MyGo builds the Windows and macOS client around its React web frontend; the server runs on Linux and is installed separately.",
+		"zh-CN": "自托管 AI 运维看板 Pilothouse 的桌面客户端。它把每个项目的前端、CDN、后端和数据库画在一张图上，显示状态、流量和告警，出了问题可以直接问内置 Agent。MyGo 基于它的 React 网页前端构建 Windows 与 macOS 客户端；服务端运行在 Linux 上，需要另行安装。",
+		"zh-TW": "自架 AI 維運看板 Pilothouse 的桌面用戶端。它把每個專案的前端、CDN、後端和資料庫畫在同一張圖上，顯示狀態、流量與告警，出問題時可以直接詢問內建的 Agent。MyGo 以它的 React 網頁前端建置 Windows 與 macOS 用戶端；伺服器端在 Linux 上執行，需另行安裝。",
+		"ja": "セルフホスト型 AI 運用ダッシュボード Pilothouse のデスクトップクライアント。プロジェクトごとにフロントエンド、CDN、バックエンド、データベースを 1 枚の図にまとめて稼働状況・トラフィック・アラートを表示し、問題が起きたら内蔵の Agent に尋ねられます。MyGo が React の Web フロントエンドから Windows・macOS 版を作り、サーバーは Linux 上で動くため別途インストールします。",
+		"ko": "셀프 호스팅 AI 운영 대시보드 Pilothouse의 데스크톱 클라이언트입니다. 프로젝트마다 프런트엔드, CDN, 백엔드, 데이터베이스를 한 장의 그림에 담아 상태, 트래픽, 알림을 보여 주고, 문제가 생기면 내장 Agent에게 바로 물어볼 수 있습니다. MyGo가 React 웹 프런트엔드로 Windows·macOS 클라이언트를 만들며, 서버는 Linux에서 실행되고 따로 설치합니다."
+	},
+	"icon": {
+		"file": "pilothouse.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "pilothouse.webp",
+	"added": "2026-12-24T09:03:25Z"
+}
