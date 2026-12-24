@@ -10,7 +10,7 @@
 		"mac"
 	],
 	"group": "agents",
-	"url": "https://github.com/open-free-llm-api/lapwing",
+	"url": "https://github.com/open-free-llm-api/openlapwing",
 	"repo": "open-free-llm-api/openlapwing",
 	"summary": {
 		"en": "A local gateway that lets Claude Code, Codex and other coding agents use any model provider.",
