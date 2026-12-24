@@ -13,18 +13,18 @@
 	"url": "https://github.com/KHWLGH/aicsiy",
 	"repo": "KHWLGH/aicsiy",
 	"summary": {
-		"en": "An image viewer and quick editor for 28 formats, including camera RAW and HDR.",
-		"zh-CN": "支持 28 种格式（含相机 RAW 与 HDR）的看图与快速修图工具。",
-		"zh-TW": "支援 28 種格式（含相機 RAW 與 HDR）的看圖與快速修圖工具。",
-		"ja": "カメラ RAW や HDR を含む 28 形式に対応した画像ビューアー兼クイック編集ツール。",
-		"ko": "카메라 RAW와 HDR을 포함한 28가지 형식을 여는 이미지 뷰어 겸 빠른 편집기."
+		"en": "A GPU image viewer and 120 Hz photo editor with RAW, HDR and side-by-side comparison.",
+		"zh-CN": "支持相机 RAW、HDR、双图对比和 120 Hz 快编的原生 GPU 看图工具。",
+		"zh-TW": "支援相機 RAW、HDR、雙圖比對與 120 Hz 快速編輯的原生 GPU 看圖工具。",
+		"ja": "カメラ RAW、HDR、2 枚の画像の比較、120 Hz での編集に対応した GPU 画像ビューアー。",
+		"ko": "카메라 RAW, HDR, 사진 두 장 비교와 120Hz 편집을 지원하는 GPU 이미지 뷰어."
 	},
 	"description": {
-		"en": "An image viewer and quick editor drawn with MyGo's native UI and GPU shaders, a single pure-Go binary with no web view. It opens 28 formats, including AVIF, HEIC, JPEG XL, OpenEXR and nine camera RAW formats, with color grading, crop, straighten and annotations. Windows is the main target: full-sensor RAW and HDR display rely on it, and macOS and Linux builds can be cross-compiled.",
-		"zh-CN": "用 MyGo 原生 UI 与 GPU 着色器绘制的看图与快速修图工具，编译为单个纯 Go 程序，没有 Web 视图。支持 28 种格式，包括 AVIF、HEIC、JPEG XL、OpenEXR 和 9 种相机 RAW，可调色、裁剪、拉直和标注。主要面向 Windows，全传感器 RAW 解码与 HDR 显示依赖该系统；macOS 与 Linux 版本可自行交叉编译。",
-		"zh-TW": "用 MyGo 原生 UI 與 GPU 著色器繪製的看圖與快速修圖工具，編譯為單一純 Go 執行檔，沒有 Web 視圖。支援 28 種格式，包括 AVIF、HEIC、JPEG XL、OpenEXR 和 9 種相機 RAW，可調色、裁切、拉正與標註。主要以 Windows 為對象，全感光元件 RAW 解碼與 HDR 顯示仰賴該系統；macOS 與 Linux 版本可自行交叉編譯。",
-		"ja": "MyGo のネイティブ UI と GPU シェーダーで描かれた画像ビューアー兼クイック編集ツールで、Web ビューのない純 Go の単一バイナリです。AVIF、HEIC、JPEG XL、OpenEXR、9 種類のカメラ RAW を含む 28 形式を開け、色調補正、トリミング、傾き補正、注釈ができます。主な対象は Windows で、フルセンサーの RAW 現像と HDR 表示は Windows が前提です。macOS 版と Linux 版はクロスコンパイルで作れます。",
-		"ko": "MyGo의 네이티브 UI와 GPU 셰이더로 그린 이미지 뷰어 겸 빠른 편집기로, 웹 뷰 없는 순수 Go 단일 바이너리입니다. AVIF, HEIC, JPEG XL, OpenEXR, 9가지 카메라 RAW를 포함한 28가지 형식을 열고 색 보정, 자르기, 수평 맞추기, 주석을 지원합니다. 주 대상은 Windows로, 풀 센서 RAW 현상과 HDR 표시는 Windows가 필요하며 macOS·Linux 빌드는 크로스 컴파일로 만들 수 있습니다."
+		"en": "Built with MyGo’s native UI, aicsiy lets you browse images inside archives, adjust colors with curves and HSL, crop and annotate in one window. It supports 37 image file extensions for viewing and 11 for export. The Windows version offers FP16 HDR and per-monitor ICC profiles. Experimental builds for macOS and Linux are available on GitHub Releases.",
+		"zh-CN": "采用 MyGo 原生界面，可直接浏览压缩包内的图片，在同一窗口完成曲线和 HSL 调色、裁剪与标注。支持 37 种图像文件扩展名，其中 11 种可用于导出。Windows 版支持 FP16 HDR 显示，可为每台显示器分别应用 ICC 色彩配置。GitHub Releases 另提供 macOS 和 Linux 实验版。",
+		"zh-TW": "採用 MyGo 原生介面，可直接瀏覽壓縮檔內的圖片，在同一視窗用曲線與 HSL 調色、裁切或標註。支援 37 種影像副檔名，其中 11 種可用於匯出。Windows 版支援 FP16 HDR 顯示，並可為每台螢幕套用各自的 ICC 色彩描述檔。GitHub Releases 另提供 macOS 與 Linux 實驗版。",
+		"ja": "MyGo のネイティブ UI を採用し、圧縮ファイル内の画像の閲覧からトーンカーブや HSL による色調補正、トリミング、注釈の追加までを 1 つのウィンドウで行えます。表示できる画像の拡張子は 37 種類で、うち 11 種類は書き出しにも対応しています。Windows 版は FP16 HDR 表示とモニターごとの ICC プロファイルに対応。GitHub Releases では macOS 版と Linux 版の実験的なビルドも配布しています。",
+		"ko": "MyGo 네이티브 UI를 사용해 한 창에서 압축 파일 안의 이미지를 바로 보고, 곡선과 HSL로 색상을 조정하거나 사진을 자르고 주석을 달 수 있습니다. 이미지 파일 확장자 37종을 읽을 수 있으며 그중 11종으로 내보낼 수 있습니다. Windows 버전은 FP16 HDR 출력과 모니터별 ICC 프로필을 지원합니다. GitHub Releases에서 macOS와 Linux용 실험 버전도 받을 수 있습니다."
 	},
 	"icon": {
 		"file": "aicsiy.webp"
