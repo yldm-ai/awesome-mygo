@@ -182,7 +182,6 @@ async function addCopy(cfg: LlmConfig | undefined, kind: EntryKind, entry: Entry
 		const copy = await writeCopy(cfg, { kind, entry, readme: facts?.readme?.text, mygoConfig: facts?.mygo ? { path: facts.mygo.path, text: facts.mygo.text } : undefined, examples, tails, choices, tags: picks.tags, platforms: picks.platforms, releaseAssets });
 		entry.summary = copy.summary;
 		if (kind === 'app' && copy.description) entry.description = copy.description;
-		say(`- Copy: written by ${cfg.model} in all five languages from the submission${facts?.readme ? ' and the README' : ''}. Read it before merging.`);
 		for (const field of picks.choices) {
 			const pick = copy.choices[field];
 			const bad = copy.badChoices[field];
