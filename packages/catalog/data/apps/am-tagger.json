@@ -6,17 +6,28 @@
 	"kind": "native",
 	"platforms": [
 		"win",
-		"linux",
 		"mac"
 	],
 	"group": "media",
 	"url": "https://github.com/runoobjerry/AM_Tagger",
 	"repo": "runoobjerry/AM_Tagger",
 	"summary": {
-		"en": "一款本地 Apple Music 专辑元数据与歌词刮削程序。更多功能和音频文件支持正在开发中。"
+		"en": "Writes Apple Music album metadata, credits, cover art and lyrics into your local music files.",
+		"zh-CN": "为本地音乐文件写入 Apple Music 专辑元数据、制作人员、封面和歌词。",
+		"zh-TW": "為本機音樂檔案寫入 Apple Music 專輯中繼資料、製作人員、封面與歌詞。",
+		"ja": "Apple Music のアルバム情報と歌詞を、手元の音楽ファイルに書き込むタグ付けツール。",
+		"ko": "Apple Music 앨범 정보와 가사를 로컬 음악 파일에 써 넣는 태그 편집기."
 	},
 	"description": {
-		"en": "一款本地 Apple Music 专辑元数据与歌词刮削程序。更多功能和音频文件支持正在开发中。"
+		"en": "A music tagger for Windows and Apple Silicon Macs, drawn with MyGo's native UI. Paste an Apple Music album link or ID and it pairs the album's tracks with your .m4a and .mp4 files, writes metadata, credits and cover art, and renames files from a template, with a preview before writing. Lyrics, embedded or saved as .lrc and .ttml, need an Apple Music subscription token. It works on whole albums only.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的音乐标签工具，支持 Windows 与 Apple Silicon Mac。粘贴 Apple Music 专辑链接或 ID，即可把专辑曲目与本地 .m4a、.mp4 文件逐一配对，写入元数据、制作人员和封面，并按模板批量重命名，写入前可先预览。内嵌歌词或导出 .lrc、.ttml 需配置 Apple Music 订阅令牌；目前只能按整张专辑处理。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的音樂標籤工具，支援 Windows 與 Apple Silicon Mac。貼上 Apple Music 專輯連結或 ID，就能把專輯曲目與本機 .m4a、.mp4 檔案逐一配對，寫入中繼資料、製作人員和封面，並依範本批次重新命名，寫入前可先預覽。內嵌歌詞或匯出 .lrc、.ttml 需設定 Apple Music 訂閱權杖；目前只能以整張專輯處理。",
+		"ja": "MyGo のネイティブ UI で描かれた、Windows と Apple Silicon Mac 向けの音楽タグ付けツール。Apple Music のアルバムのリンクか ID を貼り付けると、収録曲を手元の .m4a・.mp4 ファイルと順に対応させ、メタデータ、クレジット、カバーを書き込み、テンプレートでファイル名も一括変更します。書き込み前にプレビューで確認できます。歌詞の埋め込みや .lrc・.ttml への書き出しには Apple Music のサブスクリプショントークンが必要で、処理はアルバム単位のみです。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows·Apple Silicon Mac용 음악 태그 편집기입니다. Apple Music 앨범 링크나 ID를 붙여 넣으면 수록곡을 로컬 .m4a, .mp4 파일과 순서대로 짝지어 메타데이터, 크레디트, 커버를 써 넣고, 템플릿으로 파일 이름을 일괄 변경하며, 쓰기 전에 미리보기로 확인할 수 있습니다. 가사 내장이나 .lrc, .ttml 내보내기에는 Apple Music 구독 토큰이 필요하고, 앨범 단위로만 처리합니다."
 	},
+	"icon": {
+		"file": "am-tagger.webp"
+	},
+	"screenshot": "am-tagger.webp",
 	"added": "2026-12-24T14:59:06Z"
 }
