@@ -9,7 +9,7 @@
 		"mac"
 	],
 	"group": "media",
-	"url": "https://github.com/WhiteBr1ck/MyPlayerGO",
+	"url": "https://myplayergo.whitebr1ck.com",
 	"repo": "WhiteBr1ck/MyPlayerGO",
 	"summary": {
 		"en": "An mpv-based media player and poster-wall library for network shares, Jellyfin, Emby and Plex.",
@@ -19,18 +19,15 @@
 		"ko": "mpv 기반 플레이어와 포스터월 라이브러리. 네트워크 공유·Jellyfin·Emby·Plex 지원."
 	},
 	"description": {
-		"en": "A media player and poster-wall library for Windows 10/11 and Apple Silicon Macs, built on mpv with a MyGo web frontend. It plays from local folders, SMB, WebDAV, NFS, SFTP, FTP and Jellyfin, Emby or Plex, scrapes posters from TMDB and other sources, and handles HDR, Dolby Vision and Blu-ray discs, with full disc menus through an add-on. It also downloads for offline viewing and plays IPTV.",
-		"zh-CN": "基于 mpv 的播放器与海报墙媒体库，面向 Windows 10/11 与 Apple Silicon Mac，用 MyGo 的 Web 前端构建。可播放本地、SMB、WebDAV、NFS、SFTP、FTP 及 Jellyfin、Emby、Plex 上的内容，从 TMDB 等来源刮削海报，支持 HDR、杜比视界与蓝光原盘，安装扩展后可打开蓝光菜单。另有离线下载与 IPTV 直播。",
-		"zh-TW": "基於 mpv 的播放器與海報牆媒體庫，適用 Windows 10/11 與 Apple Silicon Mac，以 MyGo 的 Web 前端打造。可播放本機、SMB、WebDAV、NFS、SFTP、FTP 及 Jellyfin、Emby、Plex 上的內容，從 TMDB 等來源抓取海報，支援 HDR、杜比視界與藍光原盤，安裝擴充後可開啟藍光選單。另有離線下載與 IPTV 直播。",
-		"ja": "mpv ベースのメディアプレーヤー兼ポスターウォール型ライブラリ。Windows 10/11 と Apple Silicon の Mac 向けで、MyGo の Web フロントエンドで作られています。ローカル、SMB、WebDAV、NFS、SFTP、FTP、Jellyfin・Emby・Plex から再生でき、TMDB などからポスターを取得し、HDR、Dolby Vision、Blu-ray を扱えます。Blu-ray メニューは拡張で開けます。オフライン用のダウンロードや IPTV にも対応します。",
-		"ko": "mpv 기반의 미디어 플레이어 겸 포스터월 라이브러리로, Windows 10/11과 Apple Silicon Mac에서 실행되며 MyGo의 웹 프런트엔드로 만들었습니다. 로컬, SMB, WebDAV, NFS, SFTP, FTP와 Jellyfin·Emby·Plex에서 재생하고, TMDB 등에서 포스터를 가져오며, HDR, Dolby Vision, 블루레이를 다룹니다. 블루레이 메뉴는 확장으로 열 수 있습니다. 오프라인용 다운로드와 IPTV도 지원합니다."
+		"en": "A media player and poster-wall library for Windows 10/11 and macOS 14 or later, built on mpv with a MyGo web frontend. It plays from local folders, SMB, WebDAV, NFS, SFTP, FTP and Jellyfin, Emby or Plex, scrapes posters from TMDB and other sources, and handles HDR, Dolby Vision and Blu-ray discs, with full disc menus through an add-on. It also downloads for offline viewing and plays IPTV.",
+		"zh-CN": "基于 mpv 的播放器与海报墙媒体库，面向 Windows 10/11 与 macOS 14 及以上，用 MyGo 的 Web 前端构建。可播放本地、SMB、WebDAV、NFS、SFTP、FTP 及 Jellyfin、Emby、Plex 上的内容，从 TMDB 等来源刮削海报，支持 HDR、杜比视界与蓝光原盘，安装扩展后可打开蓝光菜单。另有离线下载与 IPTV 直播。",
+		"zh-TW": "基於 mpv 的播放器與海報牆媒體庫，適用 Windows 10/11 與 macOS 14 以上，以 MyGo 的 Web 前端打造。可播放本機、SMB、WebDAV、NFS、SFTP、FTP 及 Jellyfin、Emby、Plex 上的內容，從 TMDB 等來源抓取海報，支援 HDR、杜比視界與藍光原盤，安裝擴充後可開啟藍光選單。另有離線下載與 IPTV 直播。",
+		"ja": "mpv ベースのメディアプレーヤー兼ポスターウォール型ライブラリ。Windows 10/11 と macOS 14 以降向けで、MyGo の Web フロントエンドで作られています。ローカル、SMB、WebDAV、NFS、SFTP、FTP、Jellyfin・Emby・Plex から再生でき、TMDB などからポスターを取得し、HDR、Dolby Vision、Blu-ray を扱えます。Blu-ray メニューは拡張で開けます。オフライン用のダウンロードや IPTV にも対応します。",
+		"ko": "mpv 기반의 미디어 플레이어 겸 포스터월 라이브러리로, Windows 10/11과 macOS 14 이상에서 실행되며 MyGo의 웹 프런트엔드로 만들었습니다. 로컬, SMB, WebDAV, NFS, SFTP, FTP와 Jellyfin·Emby·Plex에서 재생하고, TMDB 등에서 포스터를 가져오며, HDR, Dolby Vision, 블루레이를 다룹니다. 블루레이 메뉴는 확장으로 열 수 있습니다. 오프라인용 다운로드와 IPTV도 지원합니다."
 	},
 	"icon": {
 		"file": "myplayergo.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "myplayergo.webp",
 	"added": "2026-12-22T10:08:03Z"
 }
