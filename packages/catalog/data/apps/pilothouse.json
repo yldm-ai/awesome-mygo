@@ -6,9 +6,7 @@
 	"kind": "web",
 	"platforms": [
 		"win",
-		"mac",
-		"android",
-		"ios"
+		"mac"
 	],
 	"group": "dev",
 	"url": "https://server.dev-tool.cool",
@@ -30,9 +28,6 @@
 	"icon": {
 		"file": "pilothouse.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "pilothouse.webp",
 	"added": "2026-12-24T09:03:25Z"
 }
