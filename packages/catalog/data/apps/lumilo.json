@@ -1,7 +1,7 @@
 {
 	"$schema": "../schema/app.schema.json",
 	"slug": "lumilo",
-	"name": "Lumilo",
+	"name": "Syntha",
 	"author": "kotuke",
 	"kind": "native",
 	"platforms": [
@@ -27,7 +27,7 @@
 	},
 	"screenshot": "lumilo.webp",
 	"icon": {
-		"ailogo": "lumilo"
+		"file": "lumilo.webp"
 	},
 	"added": "2026-11-04T02:24:49Z"
 }
