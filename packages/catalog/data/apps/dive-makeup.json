@@ -29,9 +29,6 @@
 	"icon": {
 		"file": "dive-makeup.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "dive-makeup.webp",
 	"added": "2026-12-22T10:08:03Z"
 }
