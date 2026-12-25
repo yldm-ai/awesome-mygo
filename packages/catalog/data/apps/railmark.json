@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "railmark",
+	"name": "Railmark",
+	"author": "Railmark",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://railmark-website.vercel.app",
+	"repo": "Railmark/Railmark",
+	"summary": {
+		"en": "Local-first workbench for release plans, requirements, sign-offs, Git checks and coding agents.",
+		"zh-CN": "本地优先的发布工作台：版本规划、需求、产品确认、本地 Git 检查与编码智能体。",
+		"zh-TW": "本機優先的發布工作台：版本規劃、需求、產品確認、本機 Git 檢查與程式碼代理。",
+		"ja": "リリース計画、要件、承認、Git チェック、コーディングエージェントを扱うローカル優先の作業台。",
+		"ko": "릴리스 계획, 요구사항, 승인, 로컬 Git 점검, 코딩 에이전트를 다루는 로컬 우선 워크벤치."
+	},
+	"description": {
+		"en": "A release and requirement workbench for macOS and a candidate Windows x64 build, made with MyGo around a Next.js web frontend over Go and SQLite. It plans versions on a board and calendar, turns comments into product sign-offs, checks local Git branches before release and runs coding agents in isolated repo copies. The web version and team sync run separately on Vercel and Supabase.",
+		"zh-CN": "面向 macOS 与 Windows x64（候选版）的本地优先发布与需求工作台，用 MyGo 搭配 Next.js 网页前端构建，后端为 Go 与 SQLite。可在看板和日历上规划版本，把讨论评论转为产品确认，发布前检查本地 Git 分支与差异，并在隔离的仓库副本中运行编码智能体。网页版与团队同步另行部署在 Vercel 和 Supabase 上。",
+		"zh-TW": "面向 macOS 與 Windows x64（候選版）的本機優先發布與需求工作台，以 MyGo 搭配 Next.js 網頁前端打造，後端為 Go 與 SQLite。可在看板和行事曆上規劃版本，把討論留言轉為產品確認，發布前檢查本機 Git 分支與差異，並在隔離的儲存庫副本中執行程式碼代理。網頁版與團隊同步另外部署於 Vercel 與 Supabase。",
+		"ja": "macOS と Windows x64（候補ビルド）向けの、ローカル優先のリリース・要件管理ワークベンチ。MyGo と Next.js の Web フロントエンドで作られ、裏側は Go と SQLite です。ボードとカレンダーでバージョンを計画し、議論のコメントをプロダクト承認に変え、リリース前にローカル Git のブランチと差分を確認し、隔離したリポジトリのコピーでコーディングエージェントを動かせます。Web 版とチーム同期は Vercel と Supabase で別に動きます。",
+		"ko": "macOS와 Windows x64(후보 빌드)용 로컬 우선 릴리스·요구사항 워크벤치로, MyGo와 Next.js 웹 프런트엔드로 만들고 Go와 SQLite가 뒤를 받칩니다. 보드와 캘린더로 버전을 계획하고, 토론 댓글을 제품 승인으로 바꾸며, 릴리스 전에 로컬 Git 브랜치와 diff를 점검하고, 격리된 저장소 사본에서 코딩 에이전트를 실행합니다. 웹 버전과 팀 동기화는 Vercel과 Supabase에서 따로 운영됩니다."
+	},
+	"icon": {
+		"file": "railmark.webp"
+	},
+	"screenshot": "railmark.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
