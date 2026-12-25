@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "koto",
+	"name": "koto",
+	"author": "jpzk",
+	"kind": "native",
+	"platforms": [
+		"linux"
+	],
+	"group": "agents",
+	"url": "https://kotovm.com",
+	"repo": "jpzk/koto",
+	"summary": {
+		"en": "Runs AI coding agents like Claude Code and Codex in isolated Firecracker microVMs on Linux.",
+		"zh-CN": "用 Firecracker 微虚拟机隔离运行 AI 编程代理的 Linux 沙箱。",
+		"zh-TW": "用 Firecracker 微虛擬機隔離執行 AI 程式設計代理的 Linux 沙箱。",
+		"ja": "AI コーディングエージェントを Firecracker のマイクロ VM で隔離実行する。",
+		"ko": "AI 코딩 에이전트를 Firecracker 마이크로 VM에서 격리해 실행하는 Linux 샌드박스."
+	},
+	"description": {
+		"en": "koto runs AI coding agents such as Claude Code, Codex or Venice on Linux, each group in its own Firecracker microVM with its own kernel, no network by default and no credentials, which a host-side proxy injects per request. It needs KVM and Intel VT or AMD-V. The entry lists a graphical client in MyGo's native UI; the daemon and its TUI are built otherwise.",
+		"zh-CN": "koto 在 Linux 上运行 Claude Code、Codex 或 Venice 等 AI 编程代理，每个组都跑在独立的 Firecracker 微虚拟机里，有自己的内核，默认不联网，也不持有凭据，密钥由宿主机上的代理按请求注入。需要 KVM 以及 Intel VT 或 AMD-V。本条目是用 MyGo 原生 UI 绘制的图形客户端，守护进程和 TUI 另行构建。",
+		"zh-TW": "koto 在 Linux 上執行 Claude Code、Codex 或 Venice 等 AI 程式設計代理，每個群組都跑在獨立的 Firecracker 微虛擬機裡，有自己的核心，預設不連網，也不持有憑證，金鑰由主機端的代理依請求注入。需要 KVM 以及 Intel VT 或 AMD-V。本條目是以 MyGo 原生 UI 繪製的圖形用戶端，常駐服務與 TUI 另行建置。",
+		"ja": "koto は Claude Code、Codex、Venice などの AI コーディングエージェントを Linux 上で動かすツールです。グループごとに専用の Firecracker マイクロ VM と独自のカーネルを用意し、既定ではネットワークも認証情報も渡さず、キーはホスト側のプロキシがリクエストごとに付け加えます。KVM と Intel VT または AMD-V が必要です。この項目は MyGo のネイティブ UI で描かれたグラフィカルクライアントで、デーモンと TUI は別の方法で作られています。",
+		"ko": "koto는 Claude Code, Codex, Venice 같은 AI 코딩 에이전트를 Linux에서 실행합니다. 그룹마다 전용 Firecracker 마이크로 VM과 자체 커널을 두고, 기본적으로 네트워크도 자격 증명도 주지 않으며 키는 호스트 쪽 프록시가 요청마다 넣어 줍니다. KVM과 Intel VT 또는 AMD-V가 필요합니다. 이 항목은 MyGo의 네이티브 UI로 그린 그래픽 클라이언트이며, 데몬과 TUI는 따로 만들어집니다."
+	},
+	"icon": {
+		"file": "koto.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "koto.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
