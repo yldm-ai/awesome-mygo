@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clatch",
+	"name": "Clatch",
+	"author": "3Craft",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/3Craft/Clatch",
+	"repo": "3Craft/Clatch",
+	"summary": {
+		"en": "Blocks direct connections outside your whitelist when your proxy goes offline.",
+		"zh-CN": "代理掉线时，拦截白名单以外的直连流量。",
+		"zh-TW": "代理斷線時，封鎖白名單以外的直連流量。",
+		"ja": "プロキシが落ちたとき、ホワイトリスト外への直接接続を遮断。",
+		"ko": "프록시가 끊기면 화이트리스트 밖으로의 직접 연결을 차단합니다."
+	},
+	"description": {
+		"en": "Clatch works alongside your proxy and, if it stops, blocks direct connections to destinations outside your whitelist, on Linux and OpenWrt gateways, a Mac or a Windows PC. MyGo's native UI draws only its desktop app for macOS, Windows and Linux gateways, which verifies protection, tests a connection, checks an IP and edits the direct list; the core tool and OpenWrt setup are made otherwise.",
+		"zh-CN": "Clatch 与现有代理配合使用，代理停止时拦截发往白名单以外目的地的直连，可运行在 Linux 与 OpenWrt 网关、Mac 和 Windows 电脑上。只有它的桌面应用由 MyGo 原生 UI 绘制，支持 macOS、Windows 和 Linux 网关，可确认防护状态、测试连接、诊断 IP、编辑直连名单；核心工具与 OpenWrt 部署另行实现。",
+		"zh-TW": "Clatch 與現有代理搭配使用，代理停止時封鎖連往白名單以外目的地的直連，可在 Linux 與 OpenWrt 閘道、Mac 和 Windows 電腦上執行。只有它的桌面應用程式由 MyGo 原生 UI 繪製，支援 macOS、Windows 和 Linux 閘道，可確認防護狀態、測試連線、診斷 IP、編輯直連名單；核心工具與 OpenWrt 部署另行實作。",
+		"ja": "Clatch は既存のプロキシと組み合わせて使い、プロキシが止まったときにホワイトリスト外の宛先への直接接続を遮断します。Linux・OpenWrt のゲートウェイ、Mac、Windows PC で動作します。MyGo のネイティブ UI で描かれているのは macOS・Windows・Linux ゲートウェイ向けのデスクトップアプリのみで、保護状態の確認、接続テスト、IP の診断、直接接続リストの編集ができます。本体のツールと OpenWrt 向けのセットアップは別に作られています。",
+		"ko": "Clatch는 기존 프록시와 함께 동작하며, 프록시가 멈추면 화이트리스트 밖의 목적지로 향하는 직접 연결을 차단합니다. Linux·OpenWrt 게이트웨이, Mac, Windows PC에서 실행됩니다. MyGo의 네이티브 UI로 그린 것은 macOS·Windows·Linux 게이트웨이용 데스크톱 앱뿐으로, 보호 상태 확인, 연결 테스트, IP 진단, 직접 연결 목록 편집을 할 수 있습니다. 핵심 도구와 OpenWrt 설정은 따로 만들어졌습니다."
+	},
+	"icon": {
+		"file": "clatch.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "clatch.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
