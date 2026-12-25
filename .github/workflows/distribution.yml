@@ -27,12 +27,6 @@ on:
       max_checks:
         description: Installers to check at most; unlimited when empty or 0
         default: ''
-  pull_request:
-    paths:
-      - .github/workflows/distribution.yml
-      - packages/enrich/src/dist*.ts
-      - packages/enrich/src/distribution*.ts
-      - packages/catalog/src/dist.ts
 
 # The runs that commit distribution.json go one at a time. A pull request's dry run commits nothing, so it has a group of its own, where a newer push to the pull request cancels the run before it; in the shared group it would take the place of a scheduled run waiting there.
 concurrency:

@@ -5,8 +5,6 @@ name: Complete submission
 # Secrets: SUBMIT_APP_PRIVATE_KEY (the site's GitHub App's key, as for the Worker), LLM_API_KEY and optionally LLM_BASE_URL for an Anthropic Messages API endpoint. Variables: SUBMIT_APP_CLIENT_ID (the app's client ID, shown on its settings page), and LLM_MODEL, default claude-opus-5-5.
 
 on:
-  pull_request:
-    types: [opened]
   workflow_dispatch:
     inputs:
       pr:
