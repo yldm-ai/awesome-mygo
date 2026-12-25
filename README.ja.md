@@ -35,7 +35,7 @@ pnpm のモノレポで、[TanStack Start](https://tanstack.com/start) が [Clou
 | `packages/catalog` | データ：`data/*.json`（アプリ、UI コンポーネント、状態管理、テンプレート、AI ツール、プラグイン、記事、ガイド）とその JSON Schema、5 言語の UI 文言、検索、投稿フォームの項目。テストで全項目を検証します。 |
 | `packages/enrich` | 投稿 bot が開いたプルリクエストを補完します：プロジェクトのリポジトリからアプリのアイコンを、フォームでアップロードされた画像か指定されたリンク（なければリポジトリ）からスクリーンショットを取り込み、5 言語の文言を Claude で書きます。`.github/workflows/enrich-submission.yml` が実行します。また `.github/workflows/verify.yml` が週に一度、掲載中のすべてのプロジェクトのリポジトリを確認し、リポジトリが変わったエントリごとにプルリクエストを開きます：リポジトリが削除・非公開化・無効化されたらエントリを外し、名前変更や移管なら更新し、ない homepage を補い、プロジェクト自身の画像ができたら仮の画像を差し替えます。アーカイブされたリポジトリや MyGo を使わなくなったものは、実行のサマリーに挙げるだけです。`.github/workflows/prune.yml` は週に一度、サイトの基準に届かないエントリを外す提案を 1 つのプルリクエストにまとめます：掲載から 30 日たってもスコアが 20 未満、180 日を超えてコミットがない、リポジトリがアーカイブされた、または MyGo を使わなくなったもの。メンテナーがマージして初めて外れ、残したエントリは再び提案されません。 |
 
-アプリのアイコンは [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo) の CDN から配信しています。ai-logo に収録されていない一部のアプリは、`apps/web/public/icons/` にある公式アイコンを使います。
+アプリのアイコンは [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo) の CDN から配信しています。ai-logo に収録されていない一部のアプリは、`apps/web/public/icons/` にある公式アイコンを使います。
 
 各アプリのページには共有カードがあります。アプリのアイコン、名前、作者、スクリーンショットを載せた 1200×630 の PNG で、リンクプレビューに表示されます。`vite build` がカードを `/og/` に生成する（コードは `apps/web/og`）ので、bot が追加したアプリにもデプロイ時にカードが付きます。カードの生成にはネットワークが必要です：ビルド時に ai-logo のアイコンを取得し、名前にラテン文字以外が含まれるときは Google Fonts からグリフも取得します。
 
@@ -106,7 +106,7 @@ bot がプルリクエストを開くと、*Complete submission* ワークフロ
 - `url` はアプリのホームページです。公式サイト、なければリポジトリの URL で、GitHub でなくてもかまいません。オープンソースのアプリは `repo` に GitHub リポジトリ（`owner/name`）を書き、クローズドソースなら省きます。
 - テキストの欄は言語ごとに 1 つずつ書きます。`en` は必須で、`zh-CN`、`zh-TW`、`ja`、`ko` は任意です。欠けている言語では英語が表示されます。
 - 各ファイルは `$schema` で自分の JSON Schema（`data/schema/`）を指しているので、VS Code などのエディタが入力中に補完とチェックをします。
-- リンクは https のみです。スクリーンショットは幅 1200px 程度の WebP を `apps/web/public/shots/` に置き、`"screenshot": "my-app.webp"` と書きます。アプリのアイコンは [ai-logo](https://github.com/yldm-tech/ai-logo) の id で `"icon": { "ailogo": "<id>" }` と書きます。アプリ自身のアイコンを使うときは 128px の WebP を `apps/web/public/icons/` に置き、`"icon": { "file": "my-app.webp" }` と書きます。省略すると文字のタイルになります。
+- リンクは https のみです。スクリーンショットは幅 1200px 程度の WebP を `apps/web/public/shots/` に置き、`"screenshot": "my-app.webp"` と書きます。アプリのアイコンは [ai-logo](https://github.com/yldm-ai/ai-logo) の id で `"icon": { "ailogo": "<id>" }` と書きます。アプリ自身のアイコンを使うときは 128px の WebP を `apps/web/public/icons/` に置き、`"icon": { "file": "my-app.webp" }` と書きます。省略すると文字のタイルになります。
 - `pnpm test` は全項目を検証し、誤りのあるファイル、項目、欄を示します。CI はすべてのプルリクエストで実行します。
 
 UI の文言は `packages/catalog/locales/` にあり、言語ごとに同じキーを持つ JSON ファイルが 1 つずつあります。基準は `zh-CN.json` です。キーを追加するときは残り 4 ファイルにも加えてください。キーの抜けや `{x}`/`{n}` プレースホルダーの不一致は `pnpm typecheck` と `pnpm test` が検出します。
@@ -114,7 +114,7 @@ UI の文言は `packages/catalog/locales/` にあり、言語ごとに同じキ
 ## クレジット
 
 - [MyGo](https://github.com/egoist/mygo) は [egoist](https://github.com/egoist) が作っています（MIT）。ショーケース、プラグイン、ガイドのデータはそのリポジトリとサイトに沿っています。
-- アプリのアイコンは [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo)（MIT、LobeHub の [lobe-icons](https://github.com/lobehub/lobe-icons) のフォーク）またはアプリ自身のアイコン、スクリーンショットは egoist/mygo のショーケースと各プロジェクトの README からのものです。いずれも各アプリの作者に帰属し、名称とロゴは各社の商標で、識別のためにのみ表示しています。
+- アプリのアイコンは [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo)（MIT、LobeHub の [lobe-icons](https://github.com/lobehub/lobe-icons) のフォーク）またはアプリ自身のアイコン、スクリーンショットは egoist/mygo のショーケースと各プロジェクトの README からのものです。いずれも各アプリの作者に帰属し、名称とロゴは各社の商標で、識別のためにのみ表示しています。
 
 ## ライセンス
 

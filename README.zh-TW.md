@@ -35,7 +35,7 @@ pnpm monorepo，由 [TanStack Start](https://tanstack.com/start) 執行在 [Clou
 | `packages/catalog` | 資料：`data/*.json`（應用、UI 元件、狀態方案、範本、AI 工具、外掛、文章、指南）及其 JSON Schema，五種語言的介面文案，搜尋與提交表單的條目。測試會驗證每個條目。 |
 | `packages/enrich` | 補全提交 bot 開的 PR：從專案倉庫取應用圖示，截圖優先用表單裡上傳的圖片或填的連結、否則從倉庫取，並用 Claude 寫五種語言的文案。由 `.github/workflows/enrich-submission.yml` 執行。`.github/workflows/verify.yml` 每週還會核驗所有已收錄專案的倉庫，倉庫有變化的條目各開一個 PR：倉庫被刪除、轉為私有或被停用時下架條目，被改名或轉移時更新條目，補上缺少的 homepage，專案有了自己的圖片後替換臨時圖；倉庫被封存或不再用 MyGo 建置時只在執行摘要裡列出。`.github/workflows/prune.yml` 每週還會開一個彙總 PR，提議下架達不到收錄標準的條目：收錄滿 30 天後評分低於 20、超過 180 天沒有提交、倉庫已封存或不再用 MyGo 建置；維護者合併才生效，保留過的條目不會再被提議。 |
 
-應用圖示來自 [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo)，由它的 CDN 提供；它未收錄的少數應用使用 `apps/web/public/icons/` 裡的官方圖示。
+應用圖示來自 [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo)，由它的 CDN 提供；它未收錄的少數應用使用 `apps/web/public/icons/` 裡的官方圖示。
 
 每個應用頁都有一張分享卡片：1200×630 的 PNG，包含應用的圖示、名稱、作者和截圖，連結預覽會顯示它。`vite build` 把卡片產生到 `/og/`（程式碼在 `apps/web/og`），所以 bot 新增的應用在部署時就有自己的卡片。產生卡片需要連網：建置時會下載 ai-logo 圖示，名稱裡有非拉丁文字時還會從 Google Fonts 取字形。
 
@@ -106,7 +106,7 @@ bot 開出 PR 後，*Complete submission* workflow 會補上表單問不到的�
 - `url` 是應用首頁：官網，沒有官網就填倉庫網址，不要求在 GitHub 上。開源應用再用 `repo` 填 GitHub 倉庫（`owner/name`），閉源應用不填。
 - 文字欄位依語言各寫一份。`en` 必填；`zh-CN`、`zh-TW`、`ja`、`ko` 可選，缺少的語言顯示英文。
 - 每個檔案都在 `$schema` 裡指向自己的 JSON Schema（在 `data/schema/`），VS Code 等編輯器會在你輸入時補全並檢查欄位。
-- 連結必須是 https。截圖請把寬約 1200px 的 WebP 放進 `apps/web/public/shots/`，並寫 `"screenshot": "my-app.webp"`。應用圖示寫 `"icon": { "ailogo": "<id>" }`，id 來自 [ai-logo](https://github.com/yldm-tech/ai-logo)；用應用自己的圖示時，把 128px 的 WebP 放進 `apps/web/public/icons/`，並寫 `"icon": { "file": "my-app.webp" }`。不寫則顯示字母圖示。
+- 連結必須是 https。截圖請把寬約 1200px 的 WebP 放進 `apps/web/public/shots/`，並寫 `"screenshot": "my-app.webp"`。應用圖示寫 `"icon": { "ailogo": "<id>" }`，id 來自 [ai-logo](https://github.com/yldm-ai/ai-logo)；用應用自己的圖示時，把 128px 的 WebP 放進 `apps/web/public/icons/`，並寫 `"icon": { "file": "my-app.webp" }`。不寫則顯示字母圖示。
 - `pnpm test` 會驗證每個條目，出錯時指出檔案、條目和欄位。CI 會在每個 PR 上執行它。
 
 介面文案在 `packages/catalog/locales/`，每種語言一個 JSON 檔案，鍵完全相同。`zh-CN.json` 是基準：新增的鍵要同時加進其餘四個檔案；缺鍵或 `{x}`/`{n}` 佔位符不一致時，`pnpm typecheck` 和 `pnpm test` 會報錯。
@@ -114,7 +114,7 @@ bot 開出 PR 後，*Complete submission* workflow 會補上表單問不到的�
 ## 致謝
 
 - [MyGo](https://github.com/egoist/mygo) 由 [egoist](https://github.com/egoist) 建立（MIT）。作品、外掛和指南的資料以它的倉庫和官網為準。
-- 應用圖示來自 [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo)（MIT，分支自 LobeHub 的 [lobe-icons](https://github.com/lobehub/lobe-icons)）或應用自己的圖示；截圖來自 egoist/mygo 的作品展示和各專案的 README。兩者都歸各應用作者所有，名稱和標誌是其商標，僅用於識別。
+- 應用圖示來自 [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo)（MIT，分支自 LobeHub 的 [lobe-icons](https://github.com/lobehub/lobe-icons)）或應用自己的圖示；截圖來自 egoist/mygo 的作品展示和各專案的 README。兩者都歸各應用作者所有，名稱和標誌是其商標，僅用於識別。
 
 ## 授權
 

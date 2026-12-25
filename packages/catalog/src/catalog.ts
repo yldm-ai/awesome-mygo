@@ -172,7 +172,7 @@ export interface App {
 	added?: string;
 }
 
-// Icons come from yldm-tech/ai-logo (its avatar renders), served by its CDN.
+// Icons come from yldm-ai/ai-logo (its avatar renders), served by its CDN.
 export const AILOGO_CDN = 'https://ailogo.yldm.ai/avatar/';
 
 // Which of an entry's images stand in until its project gives its own: the owner's GitHub avatar for an app's icon, GitHub's card of the repository or a card drawn of it for a screenshot. packages/enrich sets the list, the announcement's issue asks the project for the images on it, and whoever replaces one drops it from the list.

@@ -92,7 +92,7 @@
 			"$ref": "common.schema.json#/$defs/screenshot"
 		},
 		"icon": {
-			"description": "The app icon: its yldm-tech/ai-logo id, or a file in apps/web/public/icons/. Leave out for the letter tile.",
+			"description": "The app icon: its yldm-ai/ai-logo id, or a file in apps/web/public/icons/. Leave out for the letter tile.",
 			"oneOf": [
 				{
 					"type": "object",

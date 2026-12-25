@@ -35,7 +35,7 @@ pnpm 모노레포이며, [TanStack Start](https://tanstack.com/start)가 [Cloudf
 | `packages/catalog` | 데이터: `data/*.json`(앱, UI 컴포넌트, 상태 관리 솔루션, 템플릿, AI 도구, 플러그인, 글, 가이드)과 그 JSON Schema, 5개 언어의 UI 문구, 검색, 제출 양식의 항목. 테스트로 모든 항목을 검증합니다. |
 | `packages/enrich` | 제출 bot이 연 풀 리퀘스트를 완성합니다: 프로젝트 저장소에서 앱 아이콘을, 양식에서 업로드한 이미지나 적은 링크(없으면 저장소)에서 스크린샷을 가져오고, 5개 언어 문구를 Claude로 씁니다. `.github/workflows/enrich-submission.yml`이 실행합니다. 또한 `.github/workflows/verify.yml`이 매주 등재된 모든 프로젝트의 저장소를 확인하고, 저장소가 바뀐 항목마다 풀 리퀘스트를 엽니다: 저장소가 삭제·비공개·비활성화되면 항목을 내리고, 이름이 바뀌거나 이전되면 항목을 고치고, 없는 homepage를 채우고, 프로젝트 자체 이미지가 생기면 임시 이미지를 바꿉니다. 보관된 저장소나 더 이상 MyGo로 만들지 않는 저장소는 실행 요약에만 적습니다. `.github/workflows/prune.yml`은 매주 사이트 기준에 못 미치는 항목을 내리자는 제안을 풀 리퀘스트 하나로 엽니다: 등재 30일 뒤에도 점수가 20 미만이거나, 180일 넘게 커밋이 없거나, 저장소가 보관되었거나, 더 이상 MyGo로 만들지 않는 항목입니다. 관리자가 병합해야 내려가며, 남겨 둔 항목은 다시 제안되지 않습니다. |
 
-앱 아이콘은 [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo)의 CDN에서 가져옵니다. ai-logo에 없는 일부 앱은 `apps/web/public/icons/`의 공식 아이콘을 씁니다.
+앱 아이콘은 [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo)의 CDN에서 가져옵니다. ai-logo에 없는 일부 앱은 `apps/web/public/icons/`의 공식 아이콘을 씁니다.
 
 앱 페이지마다 공유 카드가 있습니다. 앱의 아이콘, 이름, 작성자, 스크린샷을 담은 1200×630 PNG로, 링크 미리보기에 표시됩니다. `vite build`가 카드를 `/og/`에 생성하므로(코드는 `apps/web/og`) bot이 추가한 앱도 배포될 때 카드가 생깁니다. 카드를 만들려면 네트워크가 필요합니다: 빌드할 때 ai-logo 아이콘을 받아 오고, 이름에 라틴 문자가 아닌 글자가 있으면 Google Fonts에서 글리프도 가져옵니다.
 
@@ -106,7 +106,7 @@ bot이 풀 리퀘스트를 열면 *Complete submission* 워크플로가 양식�
 - `url`은 앱의 홈페이지입니다. 공식 웹사이트, 없으면 저장소 주소이며 GitHub가 아니어도 됩니다. 오픈 소스 앱은 `repo`에 GitHub 저장소(`owner/name`)를 적고, 비공개 소스 앱은 생략합니다.
 - 텍스트 필드는 언어별로 하나씩 씁니다. `en`은 필수이고 `zh-CN`, `zh-TW`, `ja`, `ko`는 선택이며, 빠진 언어에서는 영어가 표시됩니다.
 - 각 파일은 `$schema`로 자신의 JSON Schema(`data/schema/`)를 가리키므로 VS Code 등의 편집기가 입력하는 동안 필드를 자동 완성하고 검사합니다.
-- 링크는 https여야 합니다. 스크린샷은 너비 약 1200px의 WebP를 `apps/web/public/shots/`에 두고 `"screenshot": "my-app.webp"`로 씁니다. 앱 아이콘은 [ai-logo](https://github.com/yldm-tech/ai-logo) id로 `"icon": { "ailogo": "<id>" }`를 씁니다. 앱 자체 아이콘을 쓰려면 128px WebP를 `apps/web/public/icons/`에 두고 `"icon": { "file": "my-app.webp" }`로 씁니다. 생략하면 글자 타일이 표시됩니다.
+- 링크는 https여야 합니다. 스크린샷은 너비 약 1200px의 WebP를 `apps/web/public/shots/`에 두고 `"screenshot": "my-app.webp"`로 씁니다. 앱 아이콘은 [ai-logo](https://github.com/yldm-ai/ai-logo) id로 `"icon": { "ailogo": "<id>" }`를 씁니다. 앱 자체 아이콘을 쓰려면 128px WebP를 `apps/web/public/icons/`에 두고 `"icon": { "file": "my-app.webp" }`로 씁니다. 생략하면 글자 타일이 표시됩니다.
 - `pnpm test`는 모든 항목을 검증하고 오류가 있는 파일, 항목, 필드를 알려 줍니다. CI가 모든 풀 리퀘스트에서 실행합니다.
 
 UI 문구는 `packages/catalog/locales/`에 있으며, 언어마다 키가 같은 JSON 파일이 하나씩 있습니다. 기준은 `zh-CN.json`입니다. 키를 추가할 때는 나머지 네 파일에도 넣어야 하며, 빠진 키나 `{x}`/`{n}` 자리표시자 불일치는 `pnpm typecheck`와 `pnpm test`가 잡아냅니다.
@@ -114,7 +114,7 @@ UI 문구는 `packages/catalog/locales/`에 있으며, 언어마다 키가 같�
 ## 크레딧
 
 - [MyGo](https://github.com/egoist/mygo)는 [egoist](https://github.com/egoist)가 만들었습니다(MIT). 쇼케이스, 플러그인, 가이드 데이터는 그 저장소와 사이트를 따릅니다.
-- 앱 아이콘은 [yldm-tech/ai-logo](https://github.com/yldm-tech/ai-logo)(MIT, LobeHub [lobe-icons](https://github.com/lobehub/lobe-icons)의 포크) 또는 앱 자체의 아이콘이며, 스크린샷은 egoist/mygo 쇼케이스와 각 프로젝트의 README에서 가져왔습니다. 모두 각 앱의 작성자에게 속하며, 이름과 로고는 해당 상표로 식별 목적으로만 표시합니다.
+- 앱 아이콘은 [yldm-ai/ai-logo](https://github.com/yldm-ai/ai-logo)(MIT, LobeHub [lobe-icons](https://github.com/lobehub/lobe-icons)의 포크) 또는 앱 자체의 아이콘이며, 스크린샷은 egoist/mygo 쇼케이스와 각 프로젝트의 README에서 가져왔습니다. 모두 각 앱의 작성자에게 속하며, 이름과 로고는 해당 상표로 식별 목적으로만 표시합니다.
 
 ## 라이선스
 
