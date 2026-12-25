@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "evwatch-monitor",
+	"name": "evwatch 电巡",
+	"author": "Eggbeater5925",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac",
+		"android",
+		"ios"
+	],
+	"group": "devices",
+	"url": "https://github.com/Eggbeater5925/evwatch-monitor",
+	"repo": "Eggbeater5925/evwatch-monitor",
+	"summary": {
+		"en": "Watches e-bike batteries and Chinese charging piles, auto-stops charging and sends alerts.",
+		"zh-CN": "监控电动车电池与国内充电桩，自动停充并推送通知。",
+		"zh-TW": "監控電動車電池與中國充電樁，自動停止充電並推送通知。",
+		"ja": "電動バイクのバッテリーと中国の充電スタンドを監視し、自動で充電を止めて通知。",
+		"ko": "전기자전거 배터리와 중국 충전소를 모니터링하고 자동으로 충전을 멈추며 알림을 보냅니다."
+	},
+	"description": {
+		"en": "A battery and charging monitor for e-bikes, drawn with MyGo's native UI for macOS, Windows, Android and iOS. It reads Xiaoha BMS and Tailg battery data, watches chargers on Chinese platforms such as China Tower, and stops charging when the battery is full or after a set time or cost. Alerts go to DingTalk, WeCom, Bark or the device, with iOS Dynamic Island and Android 16 Live Updates.",
+		"zh-CN": "电动车电池与充电监控工具，用 MyGo 原生 UI 绘制，支持 macOS、Windows、Android 与 iOS。它读取小哈智电 BMS 与台铃的电池数据，监控铁塔、麦希充等平台的充电桩，在充满或达到设定时长、费用时自动停充；通知可推送到钉钉、企业微信、Bark 或本机，并支持 iOS 灵动岛与 Android 16 Live Updates。",
+		"zh-TW": "電動車電池與充電監控工具，以 MyGo 原生 UI 繪製，支援 macOS、Windows、Android 與 iOS。它讀取小哈智电 BMS 與台铃的電池資料，監控铁塔、麦希充等平台的充電樁，在充飽或達到設定時長、費用時自動停止充電；通知可推送到钉钉、企业微信、Bark 或本機，並支援 iOS 動態島與 Android 16 Live Updates。",
+		"ja": "MyGo のネイティブ UI で描かれた、電動バイクのバッテリーと充電の監視ツールで、macOS、Windows、Android、iOS で動きます。小哈智电 BMS と台铃のバッテリーデータを読み取り、铁塔や麦希充など中国の充電プラットフォームを監視して、満充電になるか設定した時間・料金に達すると自動で充電を止めます。通知は钉钉、企业微信、Bark、端末本体に届き、iOS の Dynamic Island と Android 16 の Live Updates にも対応します。",
+		"ko": "MyGo의 네이티브 UI로 그린 전기자전거 배터리·충전 모니터링 앱으로, macOS, Windows, Android, iOS에서 동작합니다. 小哈智电 BMS와 台铃의 배터리 데이터를 읽고 铁塔, 麦希充 등 중국 충전 플랫폼을 감시하며, 완충되거나 정한 시간·요금에 이르면 자동으로 충전을 멈춥니다. 알림은 钉钉, 企业微信, Bark, 기기 자체로 보내고 iOS 다이내믹 아일랜드와 Android 16 Live Updates도 지원합니다."
+	},
+	"icon": {
+		"file": "evwatch-monitor.webp"
+	},
+	"screenshot": "evwatch-monitor.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
