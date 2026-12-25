@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "fettle",
+	"name": "Fettle",
+	"author": "iyazerski",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://iyazerski.github.io/fettle/",
+	"repo": "iyazerski/fettle",
+	"summary": {
+		"en": "Fixes grammar, rewrites, translates and dictates in any Mac app, using the AI model you pick.",
+		"zh-CN": "在任意 Mac 应用中纠正语法、改写、翻译和听写，AI 模型由你选择。",
+		"zh-TW": "在任何 Mac 應用程式中修正文法、改寫、翻譯與聽寫，AI 模型由你挑選。",
+		"ja": "どの Mac アプリでも文法修正、書き換え、翻訳、音声入力ができ、AI モデルは自由に選べる。",
+		"ko": "어느 Mac 앱에서든 문법 교정, 다시 쓰기, 번역, 받아쓰기를 하며 AI 모델은 직접 고릅니다."
+	},
+	"description": {
+		"en": "A native Mac app for macOS 13 and later, built with MyGo's native UI and a small Swift bridge. It underlines mistakes as you type in Mail, Slack, Chrome and most Mac apps, fixes or rewrites selected text in place, translates into 40 languages and dictates offline on Apple silicon. It uses a ChatGPT plan, any OpenAI-compatible API such as Ollama or LM Studio, or Apple's on-device model.",
+		"zh-CN": "基于 MyGo 原生 UI 与少量 Swift 桥接构建的 Mac 应用，支持 macOS 13 及以上。它在 Mail、Slack、Chrome 等大多数 Mac 应用中边打字边标出错误，就地纠正或改写选中的文字，支持 40 种语言翻译，并能在 Apple 芯片上离线听写。模型可用 ChatGPT 订阅、任意兼容 OpenAI 的 API，或 Apple 的设备端模型。",
+		"zh-TW": "以 MyGo 原生 UI 與少量 Swift 橋接打造的 Mac 應用程式，支援 macOS 13 以上。它在 Mail、Slack、Chrome 等多數 Mac 應用程式中邊打字邊標出錯誤，就地修正或改寫選取的文字，支援 40 種語言翻譯，並能在 Apple 晶片上離線聽寫。模型可用 ChatGPT 方案、任何相容 OpenAI 的 API，或 Apple 的裝置端模型。",
+		"ja": "MyGo のネイティブ UI と小さな Swift ブリッジで作られた、macOS 13 以降向けの Mac アプリ。Mail、Slack、Chrome など多くの Mac アプリで入力中の誤りに下線を引き、選択したテキストをその場で修正・書き換え、40 言語に翻訳し、Apple シリコンではオフラインで音声入力もできます。ChatGPT のプラン、Ollama や LM Studio など OpenAI 互換の API、Apple のオンデバイスモデルが使えます。",
+		"ko": "MyGo의 네이티브 UI와 작은 Swift 브리지로 만든 macOS 13 이상용 Mac 앱입니다. Mail, Slack, Chrome 등 대부분의 Mac 앱에서 입력하는 동안 오류에 밑줄을 긋고, 선택한 텍스트를 그 자리에서 교정하거나 다시 쓰며, 40개 언어로 번역하고, Apple 실리콘에서는 오프라인 받아쓰기도 합니다. ChatGPT 요금제, Ollama나 LM Studio 같은 OpenAI 호환 API, Apple의 온디바이스 모델을 쓸 수 있습니다."
+	},
+	"icon": {
+		"file": "fettle.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "fettle.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
