@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "yumebox",
+	"name": "YumeBox",
+	"author": "YumeYucca",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac",
+		"android"
+	],
+	"group": "network",
+	"url": "https://yumebox.yumeyuka.moe",
+	"repo": "YumeYucca/YumeBox",
+	"summary": {
+		"en": "A Mihomo proxy client: import subscriptions, compare latency, see which rule routed a request.",
+		"zh-CN": "基于 Mihomo 的代理客户端：导入订阅、比较节点延迟，查看请求命中的规则。",
+		"zh-TW": "基於 Mihomo 的代理用戶端：匯入訂閱、比較節點延遲，查看請求命中的規則。",
+		"ja": "Mihomo ベースのプロキシクライアント。サブスクの取り込み、遅延比較、適用ルールの確認ができる。",
+		"ko": "Mihomo 기반 프록시 클라이언트. 구독 가져오기, 지연 비교, 적용된 규칙 확인."
+	},
+	"description": {
+		"en": "An open-source proxy client: import a subscription or a mihomo YAML file, compare proxy latency and see in Connections which rule and proxy chain routed each request. MyGo builds the Windows, macOS and Linux versions with its native UI; the Android app is built separately with a patched Go toolchain. You provide the profile and proxy servers.",
+		"zh-CN": "开源代理客户端：可导入订阅或 mihomo YAML 文件，比较节点延迟，并在 Connections 中查看每个请求命中的规则和代理链。Windows、macOS 与 Linux 版由 MyGo 以原生 UI 构建，Android 版则另用打过补丁的 Go 工具链构建。配置和代理服务器需自备。",
+		"zh-TW": "開源代理用戶端：可匯入訂閱或 mihomo YAML 檔案，比較節點延遲，並在 Connections 中查看每個請求命中的規則與代理鏈。Windows、macOS 與 Linux 版由 MyGo 以原生 UI 建置，Android 版則另以修補過的 Go 工具鏈建置。設定檔與代理伺服器需自行準備。",
+		"ja": "オープンソースのプロキシクライアント。サブスクリプションや mihomo の YAML ファイルを取り込み、プロキシの遅延を比べ、Connections で各リクエストに適用されたルールとプロキシチェーンを確認できます。Windows・macOS・Linux 版は MyGo のネイティブ UI で作られ、Android 版はパッチを当てた Go ツールチェーンで別にビルドされています。プロファイルとプロキシサーバーは自分で用意します。",
+		"ko": "오픈 소스 프록시 클라이언트입니다. 구독이나 mihomo YAML 파일을 가져와 프록시 지연 시간을 비교하고, Connections에서 각 요청에 적용된 규칙과 프록시 체인을 확인할 수 있습니다. Windows, macOS, Linux 버전은 MyGo의 네이티브 UI로 만들고, Android 앱은 패치된 Go 툴체인으로 따로 빌드합니다. 프로필과 프록시 서버는 직접 준비해야 합니다."
+	},
+	"icon": {
+		"file": "yumebox.webp"
+	},
+	"screenshot": "yumebox.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
