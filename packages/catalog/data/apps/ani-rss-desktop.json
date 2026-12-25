@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ani-rss-desktop",
+	"name": "ANI-RSS Desktop",
+	"author": "wushuo894",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://docs.wushuo.top/deploy/desktop",
+	"repo": "wushuo894/ani-rss-desktop",
+	"summary": {
+		"en": "Desktop manager for ANI-RSS: runs the local anime service, manages Java 25 and adds a tray panel.",
+		"zh-CN": "ANI-RSS 桌面管理端：运行本机追番服务、管理 Java 25，并提供托盘面板。",
+		"zh-TW": "ANI-RSS 桌面管理端：執行本機追番服務、管理 Java 25，並提供系統匣面板。",
+		"ja": "ANI-RSS のデスクトップ管理ツール。本体サービスの起動、Java 25 の管理、トレイパネルを担う。",
+		"ko": "ANI-RSS 데스크톱 관리 앱. 로컬 서비스 실행, Java 25 관리, 트레이 패널 제공."
+	},
+	"description": {
+		"en": "The desktop manager for ANI-RSS, an anime tracking service that runs on Java; MyGo builds this manager with a Vuetify web frontend, and ANI-RSS itself is a separate project. It starts, stops and updates the local ani-rss service, finds or downloads Eclipse Temurin 25, shows live logs, opens the Web UI and stays in a tray panel when the window is closed.",
+		"zh-CN": "ANI-RSS 追番服务的桌面管理端，基于 MyGo 与 Vuetify 以 Web 前端构建；ANI-RSS 本体是另行开发的 Java 服务。它可以启动、停止和更新本机 ani-rss 服务，自动发现或下载 Eclipse Temurin 25，查看实时日志，一键打开 Web UI，关闭主窗口后收进托盘面板继续运行。",
+		"zh-TW": "ANI-RSS 追番服務的桌面管理端，以 MyGo 與 Vuetify 的 Web 前端打造；ANI-RSS 本體是另外開發的 Java 服務。它能啟動、停止與更新本機 ani-rss 服務，自動找到或下載 Eclipse Temurin 25，檢視即時日誌，一鍵開啟 Web UI，關閉主視窗後縮到系統匣面板繼續執行。",
+		"ja": "アニメ追跡サービス ANI-RSS のデスクトップ管理ツールで、MyGo と Vuetify の Web フロントエンドで作られています。ANI-RSS 本体は別に開発されている Java のサービスです。ローカルの ani-rss サービスの起動・停止・更新、Java 25 の検出や Eclipse Temurin 25 のダウンロード、リアルタイムログの表示、Web UI を開く操作ができ、メインウィンドウを閉じてもトレイパネルから動き続けます。",
+		"ko": "애니 추적 서비스 ANI-RSS의 데스크톱 관리 앱으로, MyGo와 Vuetify 웹 프런트엔드로 만들었습니다. ANI-RSS 본체는 따로 개발되는 Java 서비스입니다. 로컬 ani-rss 서비스를 시작·중지·업데이트하고, Java 25를 찾거나 Eclipse Temurin 25를 내려받으며, 실시간 로그를 보여 주고 Web UI를 열 수 있고, 창을 닫아도 트레이 패널에서 계속 실행됩니다."
+	},
+	"icon": {
+		"file": "ani-rss-desktop.webp"
+	},
+	"screenshot": "ani-rss-desktop.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
