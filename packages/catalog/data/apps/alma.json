@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "alma",
+	"name": "Alma",
+	"author": "yetone",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac",
+		"android",
+		"ios"
+	],
+	"group": "agents",
+	"url": "https://alma.now",
+	"repo": "yetone/alma",
+	"summary": {
+		"en": "Shows each Claude Code, Codex and pi agent as a chat and tells you which one needs you.",
+		"zh-CN": "把 Claude Code、Codex 和 pi 智能体显示为对话，提示哪个在等你。",
+		"zh-TW": "把 Claude Code、Codex 和 pi 代理顯示為對話，提示哪個在等你。",
+		"ja": "Claude Code、Codex、pi のエージェントをチャットで表示し、対応待ちを知らせる。",
+		"ko": "Claude Code, Codex, pi 에이전트를 채팅으로 보여 주고 응답 대기를 알립니다."
+	},
+	"description": {
+		"en": "The desktop app of Alma, an AI agent harness and GUI client for herdr, drawn with MyGo's native UI on macOS, Windows and Linux. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and has its own agent with skills, MCP and local memory. The iPhone and Android apps are written separately in Swift and Kotlin.",
+		"zh-CN": "Alma 是 AI 智能体运行平台，也是 herdr 的图形客户端；这里收录的是它的桌面版，用 MyGo 原生 UI 绘制，支持 macOS、Windows 和 Linux。它把每个 Claude Code、Codex 和 pi 智能体显示为对话，提示哪个在等你回应，还自带支持技能、MCP 和本地记忆的智能体。iPhone 与 Android 版另用 Swift 和 Kotlin 编写。",
+		"zh-TW": "Alma 是 AI 代理執行平台，也是 herdr 的圖形用戶端；這裡收錄的是它的桌面版，用 MyGo 原生 UI 繪製，支援 macOS、Windows 和 Linux。它把每個 Claude Code、Codex 和 pi 代理顯示為對話，提示哪個在等你回應，還內建支援技能、MCP 和本機記憶的代理。iPhone 與 Android 版另以 Swift 和 Kotlin 撰寫。",
+		"ja": "AI エージェントハーネスであり herdr の GUI クライアントでもある Alma のデスクトップ版で、MyGo のネイティブ UI で描かれ、macOS・Windows・Linux で動きます。Claude Code、Codex、pi の各エージェントをチャットとして表示し、どれが対応を待っているかを知らせるほか、スキル、MCP、ローカルメモリーを備えた独自のエージェントも持ちます。iPhone 版と Android 版は Swift と Kotlin で別に書かれています。",
+		"ko": "AI 에이전트 하네스이자 herdr의 GUI 클라이언트인 Alma의 데스크톱 앱으로, MyGo의 네이티브 UI로 그렸으며 macOS, Windows, Linux에서 동작합니다. Claude Code, Codex, pi 에이전트를 각각 채팅으로 보여 주고 어느 쪽이 응답을 기다리는지 알려 주며, 스킬, MCP, 로컬 메모리를 갖춘 자체 에이전트도 있습니다. iPhone과 Android 앱은 Swift와 Kotlin으로 따로 만들었습니다."
+	},
+	"icon": {
+		"file": "alma.webp"
+	},
+	"screenshot": "alma.webp",
+	"added": "2026-12-25T09:16:32Z"
+}
