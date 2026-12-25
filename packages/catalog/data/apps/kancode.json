@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "kancode",
+	"name": "KanCode",
+	"author": "legibet",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/legibet/kancode",
+	"repo": "legibet/kancode",
+	"summary": {
+		"en": "A lightweight native code editor built with pure Go and MyGo, with Git worktrees, diffs, and an integrated terminal.",
+		"zh-CN": "基于纯 Go 和 MyGo 的轻量原生代码编辑器，支持 Git worktree、并排 Diff 和集成终端。"
+	},
+	"description": {
+		"en": "KanCode is a lightweight native desktop code editor written in pure Go and MyGo. It supports in-window Git worktree sessions, hunk- and line-level staging, merge-base branch comparison, tree-sitter symbols, parallel search, an integrated terminal, local history, and native Markdown, image, and PDF previews.",
+		"zh-CN": "KanCode 是一款基于纯 Go 和 MyGo 打造的轻量原生桌面代码编辑器，支持单窗口多 Git worktree 会话切换、块级与行级暂存、基于 merge-base 的分支对比、tree-sitter 符号大纲与跳转、并行全文搜索、集成终端、本地历史时间线以及原生 Markdown、图片和 PDF 预览。"
+	},
+	"added": "2026-12-25T17:50:59Z"
+}
