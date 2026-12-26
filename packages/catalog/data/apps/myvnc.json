@@ -13,18 +13,18 @@
   "url": "https://github.com/si-mods/MyVNC",
   "repo": "si-mods/MyVNC",
   "summary": {
-    "en": "A native viewer for VNC and Remote Desktop on Windows and macOS, ported from TigerVNC.",
-    "zh-CN": "原生 VNC 与远程桌面查看器，支持 Windows 与 macOS，移植自 TigerVNC。",
-    "zh-TW": "原生 VNC 與遠端桌面檢視器，支援 Windows 與 macOS，移植自 TigerVNC。",
-    "ja": "TigerVNC から移植した、Windows と macOS 対応のネイティブ VNC・リモートデスクトップビューア。",
-    "ko": "TigerVNC에서 포팅한, Windows·macOS용 네이티브 VNC·원격 데스크톱 뷰어."
+    "en": "Native pure-Go VNC, Apple Remote Desktop (ARD), Microsoft RDP, and 120 Hz Mac Companion (MDP) client for Windows and macOS.",
+    "zh-CN": "纯 Go 原生多协议远程桌面客户端，支持 Windows 与 macOS，在一个多标签窗口中统一 VNC、ARD、RDP 与 120 Hz Mac Companion (MDP)。",
+    "zh-TW": "純 Go 原生多協定遠端桌面用戶端，支援 Windows 與 macOS，在單一多分頁視窗中整合 VNC、ARD、RDP 與 120 Hz Mac Companion (MDP)。",
+    "ja": "Windows と macOS 向けの純 Go 製ネイティブ遠隔デスクトップクライアント。VNC、ARD、RDP、120 Hz Mac Companion (MDP) を 1 つのタブウィンドウで統合。",
+    "ko": "Windows·macOS용 순수 Go 네이티브 원격 데스크톱 클라이언트. VNC, ARD, RDP, 120 Hz Mac Companion(MDP)을 하나의 탭 창에서 지원."
   },
   "description": {
-    "en": "A VNC and Microsoft Remote Desktop viewer for Windows and macOS, rebuilt from TigerVNC with MyGo's native UI — no Electron, nothing to install. Connecting to a Mac uses its built-in Screen Sharing (Apple Remote Desktop), no extra software on the Mac, streaming HEVC/H.264 at the source frame rate with GPU decoding, link-adaptive quality and file transfer both ways.",
-    "zh-CN": "面向 Windows 与 macOS 的 VNC 与微软远程桌面查看器，基于 TigerVNC 以 MyGo 原生 UI 重建——无 Electron，无需安装任何东西。连接 Mac 走系统自带的屏幕共享（Apple Remote Desktop），Mac 端无需安装额外软件：高性能模式以源帧率串流 HEVC/H.264，GPU 解码，画质随网络自适应，并支持双向文件传输。",
-    "zh-TW": "面向 Windows 與 macOS 的 VNC 與微軟遠端桌面檢視器，基於 TigerVNC 以 MyGo 原生 UI 重建——無 Electron，無需安裝任何東西。連線 Mac 走系統內建的螢幕共享（Apple Remote Desktop），Mac 端無需安裝額外軟體：高效能模式以原始影格率串流 HEVC/H.264，GPU 解碼，畫質隨網路自適應，並支援雙向檔案傳輸。",
-    "ja": "Windows と macOS 向けの VNC・Microsoft リモートデスクトップビューアー。TigerVNC をベースに MyGo のネイティブ UI で再構築——Electron 不要、インストール不要。Mac への接続は macOS 内蔵のスクリーン共有（Apple Remote Desktop）を使い、Mac 側に追加ソフトウェアは不要：高パフォーマンスモードはソースのフレームレートで HEVC/H.264 をストリーミングし GPU でデコード、画質は回線に適応し、ファイルの双方向転送にも対応。",
-    "ko": "Windows·macOS용 VNC 및 Microsoft 원격 데스크톱 뷰어. TigerVNC를 기반으로 MyGo 네이티브 UI로 재구축——Electron 없음, 설치 불필요. Mac 연결은 macOS 내장 화면 공유(Apple Remote Desktop)를 사용해 Mac에 추가 소프트웨어가 필요 없습니다: 고성능 모드는 원본 프레임 레이트로 HEVC/H.264를 스트리밍하고 GPU에서 디코딩하며, 화질은 회선에 적응하고 양방향 파일 전송도 지원합니다."
+    "en": "A native, Electron-free multi-protocol remote desktop client for Windows and macOS built with pure Go and MyGo. Mixes VNC (RFB), Apple Screen Sharing High Performance (HEVC 4:4:4/H.264 over SRTP with GPU decoding and drag-and-drop file transfer), Microsoft RDP (native mstscax on Windows and pure-Go RDP 8+ MS-RDPEGFX with VideoToolbox/Metal GPU on macOS), and its bundled 120 Hz Mac Companion (MDP) featuring encrypted UDP + FEC parity, virtual Main Display, physical privacy curtain, clamshell lid-awake support, multi-session tabs, and optional MCP / hidden-desktop modes.",
+    "zh-CN": "基于纯 Go 与 MyGo 构建的无 Electron 原生多协议远程桌面客户端，支持 Windows 与 macOS。在一个多标签窗口内同时支持标准 VNC (RFB)、Apple 远程桌面高性能模式（HEVC 4:4:4 / H.264 GPU 硬解与拖放传文件）、微软 RDP（Windows 嵌入原生 mstscax，macOS 内置纯 Go RDP 8+ MS-RDPEGFX VideoToolbox/Metal GPU 管线），以及内置 120 Hz Mac Companion（MDP），提供加密 UDP + FEC 抗丢包、虚拟主屏与窗口归集、物理屏隐私黑屏帘、合盖防休眠与可选 MCP / 隐藏桌面模式。",
+    "zh-TW": "基於純 Go 與 MyGo 打造的無 Electron 原生多協定遠端桌面用戶端，支援 Windows 與 macOS。在單一多分頁視窗中同時支援標準 VNC (RFB)、Apple 遠端桌面高效能模式（HEVC 4:4:4 / H.264 GPU 硬解與拖放傳檔）、微軟 RDP（Windows 內嵌原生 mstscax，macOS 內建純 Go RDP 8+ MS-RDPEGFX VideoToolbox/Metal GPU 管線），以及內建 120 Hz Mac Companion（MDP），提供加密 UDP + FEC 抗封包遺失、虛擬主螢幕與視窗歸集、實體螢幕隱私黑幕、闔蓋防休眠與可選 MCP / 隱藏桌面模式。",
+    "ja": "純 Go と MyGo で構築された Electron 不要の Windows・macOS 向けネイティブ遠隔デスクトップクライアント。VNC (RFB)、Apple 画面共有の高パフォーマンスモード（HEVC 4:4:4 / H.264 の GPU デコードとドラッグ＆ドロップ転送）、Microsoft RDP（Windows はネイティブ mstscax、macOS は純 Go 製 RDP 8+ MS-RDPEGFX + VideoToolbox/Metal GPU）、さらに内蔵 120 Hz Mac Companion (MDP) を単一のタブウィンドウで統合。暗号化 UDP + FEC パリティ、仮想メインディスプレイ、物理画面プライバシーカーテン、クラムシェル維持、任意の MCP / 隠しデスクトップ機能に対応。",
+    "ko": "순수 Go와 MyGo로 구축한 Electron 없는 Windows·macOS용 네이티브 다중 프로토콜 원격 데스크톱 클라이언트. 단일 탭 창에서 VNC(RFB), Apple 화면 공유 고성능 모드(HEVC 4:4:4/H.264 GPU 디코딩 및 드래그 앤 드롭 파일 전송), Microsoft RDP(Windows 네이티브 mstscax 및 macOS 순수 Go RDP 8+ MS-RDPEGFX VideoToolbox/Metal GPU), 내장 120 Hz Mac Companion(MDP)을 함께 지원하며 암호화 UDP + FEC 패리티, 가상 메인 디스플레이, 물리 화면 프라이버시 커튼, 클램쉘 유지 및 선택적 MCP / 숨김 데스크톱 모드를 제공합니다."
   },
   "icon": {
     "file": "myvnc.webp"
