@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "linux-file-look",
+	"name": "Linux File Look",
+	"author": "a145789",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/a145789/linux-file-look",
+	"repo": "a145789/linux-file-look",
+	"summary": {
+		"en": "A lightweight native Windows file browser for Linux servers over SSH/SFTP, read-only by default with built-in previews and an interactive shell.",
+		"zh-CN": "轻量级原生 Windows SSH/SFTP Linux 文件浏览器，默认只读，内置代码/Markdown/图片/音视频预览与交互式远程 Shell。"
+	},
+	"description": {
+		"en": "Linux File Look is a lightweight native Windows x64 desktop tool built with MyGo and pure Go (no WebView) for browsing Linux server files over SSH/SFTP like a local folder. It is read-only by default with multi-tab and multi-window browsing, list and large-icon views, drag-out copy and drag-in upload, read-only previews (code highlighting, Markdown, images, audio, and video), an on-demand interactive shell, and an optional opt-in Rust helper for remote thumbnails and faster read-only access.",
+		"zh-CN": "Linux File Look 是一款基于 Go 与 MyGo 原生 UI（无 WebView）打造的 Windows x64 桌面工具，用于像浏览本地文件夹一样通过 SSH/SFTP 查看 Linux 服务器文件。默认只读，支持多标签与多窗口、列表与大图标双视图、拖出复制与拖入上传、独立只读预览（代码高亮、Markdown、图片、音视频）、右键打开交互式远程 Shell，以及按连接显式启用的可选 Rust 远端缩略图与只读加速助手。"
+	},
+	"added": "2026-12-26T14:25:18Z"
+}
