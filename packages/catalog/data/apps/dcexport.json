@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dcexport",
+	"name": "DCExport",
+	"author": "sao-coding",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/sao-coding/dcexport",
+	"repo": "sao-coding/dcexport",
+	"summary": {
+		"en": "Export Discord channel and DM history to DiscordChatExporter-compatible JSON for Dixi, with incremental sync, remembered channel selections, and a portable desktop app plus CLI."
+	},
+	"description": {
+		"en": "Export Discord channel and DM history to DiscordChatExporter-compatible JSON for Dixi, with incremental sync, remembered channel selections, and a portable desktop app plus CLI."
+	},
+	"added": "2026-12-27T15:44:31Z"
+}
