@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygo-ink-ui",
+	"name": "mygo-ink-ui",
+	"author": "iamyoki",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "Pure Go native UI component library for MyGo with a sharp print-brutalist e-ink aesthetic: 40 interactive Storybook modules across 7 packages, LightPaper and DarkCarbon theme tokens, Lucide icons, and GPU halftone/Bayer dither VFX shaders.",
+		"zh-CN": "面向 MyGo Native UI 的纯 Go 组件库，采用锐利印刷粗野主义 × 克制墨水屏风格：包含 7 个包共 40 个交互式 Storybook 模块、LightPaper/DarkCarbon 双极性主题令牌、Lucide 图标，以及 GPU 半色调与 Bayer 抖动 VFX 着色器。",
+		"zh-TW": "面向 MyGo Native UI 的純 Go 元件庫，採用銳利印刷粗野主義 × 克制電子紙風格：包含 7 個套件共 40 個互動式 Storybook 模組、LightPaper/DarkCarbon 雙極性主題權杖、Lucide 圖示，以及 GPU 半色調與 Bayer 抖動 VFX 著色器。",
+		"ja": "シャープな印刷ブルータリズムと抑制された電子ペーパー調を備えた MyGo Native UI 向け純 Go コンポーネントライブラリ。7 パッケージ・40 のインタラクティブな Storybook モジュール、LightPaper/DarkCarbon のテーマトークン、Lucide アイコン、GPU ハーフトーン／Bayer ディザ VFX シェーダーを収録します。",
+		"ko": "날카로운 인쇄 브루탈리즘과 절제된 전자잉크 감성의 MyGo Native UI용 순수 Go 컴포넌트 라이브러리입니다. 7개 패키지·40개 인터랙티브 Storybook 모듈, LightPaper/DarkCarbon 테마 토큰, Lucide 아이콘, GPU 하프톤 및 Bayer 디더 VFX 셰이더를 제공합니다."
+	},
+	"repo": "iamyoki/mygo-ink-ui",
+	"url": "https://github.com/iamyoki/mygo-ink-ui",
+	"homepage": "https://iamyoki.github.io/mygo-ink-ui/",
+	"screenshot": "mygo-ink-ui.webp",
+	"added": "2026-12-27T07:20:41Z"
+}
