@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tailchat",
+	"name": "TailChat",
+	"author": "jae-jae",
+	"kind": "native",
+	"platforms": [
+		"mac",
+		"win",
+		"linux",
+		"ios",
+		"android"
+	],
+	"group": "chat",
+	"url": "https://tailchat.1team.top",
+	"repo": "jae-jae/tailchat",
+	"summary": {
+		"en": "Account-free, pure-Go P2P messaging and file transfer across your phone, computer, and TV.",
+		"zh-CN": "不用账号、不经云端的纯 Go 跨设备文字与原图大文件互传工具，支持手机、电脑与电视。",
+		"zh-TW": "不用帳號、不經雲端的純 Go 跨裝置文字與原圖大檔互傳工具，支援手機、電腦與電視。",
+		"ja": "アカウント不要・クラウド不要の純 Go 製 P2P テキスト＆原画ファイル転送アプリ。",
+		"ko": "계정과 클라우드 없이 기기 간 텍스트와 원본 파일을 주고받는 순수 Go P2P 전송 앱."
+	},
+	"description": {
+		"en": "TailChat links your own phones, computers, and Android TVs into one private, end-to-end encrypted device group with no accounts or cloud servers. Pair devices by QR code to share text, original uncompressed photos, and resumable multi-GB files directly over LAN or across networks, organize topics into channels, optionally run a Docker/headless NAS node, and push messages or files from AI tools via MCP or CLI.",
+		"zh-CN": "TailChat 将你的手机、电脑与 Android TV 连成一个私密、端到端加密的设备小群，无需注册账号，也不经由云端存储数据。扫码一次即可完成配对，在局域网直连或跨网络环境下互传文字、无压缩原图原视频与可断点续传的 GB 级大文件；支持多频道整理与全文搜索、NAS/Docker 常驻节点，以及通过 MCP 与 CLI 让 AI 工具直接把结果和文件推送到手机。",
+		"zh-TW": "TailChat 將你的手機、電腦與 Android TV 連成一個私密、端到端加密的裝置小群，無需註冊帳號，也不經由雲端儲存資料。掃碼一次即可完成配對，在區網直連或跨網路環境下互傳文字、無壓縮原圖原影片與可斷點續傳的 GB 級大檔；支援多頻道整理與全文搜尋、NAS/Docker 常駐節點，以及透過 MCP 與 CLI 讓 AI 工具直接把結果與檔案推送到手機。",
+		"ja": "TailChat はアカウントやクラウドサーバーを使わずに、自分のスマホ・PC・Android TV をひとつのエンドツーエンド暗号化プライベートグループにつなぐアプリです。QR コードでペアリングするだけで、LAN 直結やネットワーク越しにテキスト・無圧縮のオリジナル写真や動画・レジューム対応の大容量ファイルを高速転送でき、チャンネル管理や検索、NAS/Docker 常駐ノード、MCP や CLI 経由での AI ツールからの通知・ファイル送信にも対応しています。",
+		"ko": "TailChat은 계정이나 클라우드 서버 없이 내 스마트폰·PC·Android TV를 하나의 종단간 암호화 비공개 기기 그룹으로 연결해 줍니다. QR 코드 한 번으로 페어링해 LAN 직결 또는 외부 네트워크에서 텍스트, 무압축 원본 사진·동영상, 이어받기를 지원하는 대용량 파일을 빠르게 주고받을 수 있으며, 채널별 정리·검색, NAS/Docker 상시 노드, MCP·CLI를 통한 AI 도구 전송까지 지원합니다."
+	},
+	"icon": {
+		"file": "tailchat.webp"
+	},
+	"screenshot": "tailchat.webp",
+	"added": "2026-12-28T09:05:00Z"
+}
