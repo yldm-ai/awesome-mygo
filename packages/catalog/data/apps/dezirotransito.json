@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dezirotransito",
+	"name": "DeziroTransito",
+	"author": "qiyuanhuakai",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://deziro.qiyuaner.moe/#dezirotransito",
+	"repo": "qiyuanhuakai/dezirotransito",
+	"summary": {
+		"en": "A desktop file shelf that lets you collect files from multiple windows, preview and tag them, keep copies, and drag them out together；一款桌面文件架，可让你从多个窗口收集文件，进行预览、标记及保存副本，还能将它们一并拖出。"
+	},
+	"description": {
+		"en": "A desktop file shelf that lets you collect files from multiple windows, preview and tag them, keep copies, and drag them out together；一款桌面文件架，可让你从多个窗口收集文件，进行预览、标记及保存副本，还能将它们一并拖出。"
+	},
+	"added": "2026-12-29T09:31:08Z"
+}
