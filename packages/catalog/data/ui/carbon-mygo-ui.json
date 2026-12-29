@@ -1,0 +1,18 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "carbon-mygo-ui",
+	"name": "Carbon for MyGo",
+	"author": "AkagiYui",
+	"tag": "theme",
+	"surface": "native",
+	"repo": "AkagiYui/carbon-mygo-ui",
+	"url": "https://github.com/AkagiYui/carbon-mygo-ui",
+	"summary": {
+		"en": "An independent implementation of the Carbon Design System for native MyGo apps. Includes forms, data tables, date pickers, four themes, 102 Carbon icons and an interactive gallery with Go examples.",
+		"zh-CN": "为 MyGo 原生应用独立实现的 Carbon 组件库，提供表单、数据表格、日期选择器、四套主题和 102 个 Carbon 图标。可在交互式示例中查看 Go 源码。",
+		"zh-TW": "為 MyGo 原生應用程式獨立實作的 Carbon 元件庫，提供表單、資料表格、日期選擇器、四套佈景主題與 102 個 Carbon 圖示。可在互動式範例中檢視 Go 原始碼。",
+		"ja": "MyGo ネイティブアプリ向けに Carbon Design System を Go で独自に実装したコンポーネントライブラリ。フォーム、データテーブル、日付ピッカー、4 種のテーマ、102 個の Carbon アイコン、Go コード付きのサンプルを収録。",
+		"ko": "MyGo 네이티브 앱을 위해 Carbon 디자인 시스템을 Go로 독립 구현한 컴포넌트 라이브러리입니다. 폼, 데이터 테이블, 날짜 선택기, 테마 4종, Carbon 아이콘 102개와 Go 코드를 볼 수 있는 대화형 예제를 제공합니다."
+	},
+	"added": "2026-12-29T13:39:39Z"
+}
