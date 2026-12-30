@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "jjgo",
+	"name": "jjgo",
+	"author": "zmj159809",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://zmj159809.github.io/jjgo/",
+	"repo": "zmj159809/jjgo",
+	"summary": {
+		"en": "Native cross-platform Jujutsu desktop client that unifies the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history into one desktop workbench."
+	},
+	"description": {
+		"en": "Native cross-platform Jujutsu desktop client that unifies the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history into one desktop workbench."
+	}
+}
