@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "kestray",
+	"name": "Kestray",
+	"author": "Ciao1019",
+	"kind": "native",
+	"platforms": [
+		"mac",
+		"win"
+	],
+	"group": "system",
+	"url": "https://kestray.wl.do",
+	"repo": "Ciao1019/kestray",
+	"summary": {
+		"en": "Local desktop search for macOS and Windows with keyword, semantic, OCR, voice, and video subtitle search.",
+		"zh-CN": "纯 Go + MyGo 原生打造的完全本地桌面搜索客户端，支持毫秒级关键词、语义、图片 OCR、语音转写与视频字幕搜索。",
+		"zh-TW": "純 Go + MyGo 原生打造的完全本地桌面搜尋用戶端，支援毫秒級關鍵字、語意、圖片 OCR、語音轉寫與影片字幕搜尋。",
+		"ja": "完全ローカルのデスクトップ検索。キーワード・意味・OCR・音声・動画字幕検索に対応。",
+		"ko": "키워드·시맨틱·OCR·음성·동영상 자막을 지원하는 완전 로컬 데스크톱 검색 앱."
+	},
+	"description": {
+		"en": "Kestray is a fully local desktop search client for macOS and Windows built natively in Go with MyGo Native UI — no HTML, JavaScript, WebView, or Electron. Press the global shortcut to search filenames (including Chinese Pinyin), document full-text, PDF and image OCR, local EmbeddingGemma 2 semantic vectors, whisper.cpp audio transcripts with inline snippet playback, and video subtitles and keyframes, all strictly on-device with zero file uploads.",
+		"zh-CN": "Kestray 是一款完全运行在本机的桌面搜索客户端，支持 macOS 与 Windows，使用纯 Go 与 MyGo Native UI 原生开发，零 WebView 与 Electron。按下全局快捷键即可在同一个磨砂搜索框内搜索文件名（含中文拼音）、文档正文、PDF 与图片 OCR、基于 EmbeddingGemma 2 的本地语义向量、whisper.cpp 音频语音转写与片段试听，以及视频字幕与关键帧画面，所有索引与模型推理均在本地完成，不上传任何文件。",
+		"zh-TW": "Kestray 是一款完全在本機執行的桌面搜尋用戶端，支援 macOS 與 Windows，以純 Go 與 MyGo Native UI 原生開發，不含 WebView 與 Electron。按下全域快速鍵即可在同一個霧面搜尋框內搜尋檔名（含中文拼音）、文件全文、PDF 與圖片 OCR、基於 EmbeddingGemma 2 的本機語意向量、whisper.cpp 音訊語音轉寫與片段試聽，以及影片字幕與關鍵影格，所有索引與模型推論均在本機完成，不上傳任何檔案。",
+		"ja": "Kestray は macOS と Windows 向けの完全ローカル動作デスクトップ検索クライアントで、WebView や Electron を使わず Go と MyGo Native UI でネイティブに構築されています。グローバルショートカットから、ファイル名（中国語ピンイン対応）、文書全文、PDF・画像の OCR、EmbeddingGemma 2 によるローカルセマンティック検索、whisper.cpp の音声文字起こしとクリップ再生、動画の字幕やキーフレームまで、すべてのインデックス作成と推論を端末内で完結して検索できます。",
+		"ko": "Kestray는 WebView나 Electron 없이 순수 Go와 MyGo Native UI로 개발된 macOS·Windows용 완전 로컬 데스크톱 검색 클라이언트입니다. 전역 단축키를 눌러 파일명(중국어 병음 포함), 문서 전문, PDF 및 이미지 OCR, EmbeddingGemma 2 기반 로컬 시맨틱 벡터, whisper.cpp 오디오 음성 전사 및 구간 미리듣기, 동영상 자막과 키프레임까지 모든 인덱싱과 모델 추론을 기기 내에서 처리하며 파일을 외부로 업로드하지 않습니다."
+	},
+	"icon": {
+		"file": "kestray.webp"
+	},
+	"screenshot": "kestray.webp",
+	"added": "2026-12-31T06:34:17Z"
+}
