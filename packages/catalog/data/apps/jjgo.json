@@ -13,9 +13,18 @@
 	"url": "https://zmj159809.github.io/jjgo/",
 	"repo": "zmj159809/jjgo",
 	"summary": {
-		"en": "Native cross-platform Jujutsu desktop client that unifies the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history into one desktop workbench."
+		"en": "Native cross-platform Jujutsu desktop client unifying the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history in one workbench.",
+		"zh-CN": "原生跨平台 Jujutsu 桌面客户端，将提交 DAG、变更 ID、工作区、差异对比、代码评审、GitHub PR 与可撤销操作历史整合于同一工作台。",
+		"zh-TW": "原生跨平台 Jujutsu 桌面用戶端，將提交 DAG、變更 ID、工作區、差異比對、程式碼審查、GitHub PR 與可復原操作歷史整合於同一工作台。",
+		"ja": "コミット DAG、チェンジ ID、ワークスペース、差分、コードレビュー、GitHub PR、取り消し可能な操作履歴を 1 つのワークベンチに統合した、クロスプラットフォーム対応の Jujutsu ネイティブデスクトップクライアント。",
+		"ko": "커밋 DAG, 체인지 ID, 워크스페이스, diff, 코드 리뷰, GitHub PR, 실행 취소 가능한 작업 기록을 하나의 워크벤치로 통합한 크로스 플랫폼 Jujutsu 네이티브 데스크톱 클라이언트입니다."
 	},
 	"description": {
-		"en": "Native cross-platform Jujutsu desktop client that unifies the commit DAG, change IDs, workspaces, diffs, code review, GitHub pull requests and undoable operation history into one desktop workbench."
-	}
+		"en": "jjgo is a native cross-platform desktop client for Jujutsu (jj), built to make the version control model approachable without hiding its power. It presents the commit DAG as an interactive graph where you can inspect commits, follow change IDs across rewrites, and navigate branches and bookmarks visually. Workspaces are managed from a single panel, so multiple working copies of the same repository stay organized. A built-in diff viewer highlights changes side by side and supports per-file staging and review. The integrated code review flow lets you read and comment on changes before they land, while GitHub pull request support connects local work directly to remote collaboration. Every action is recorded in an undoable operation history, so experiments are safe: you can step back through operations and restore earlier states at any time. jjgo runs natively on Windows, Linux and macOS, and is designed as a focused desktop workbench rather than a thin wrapper around the command line.",
+		"zh-CN": "jjgo 是一款原生跨平台的 Jujutsu（jj）桌面客户端，目标是让这套版本控制模型既易于上手又不失强大。它以可交互的图形展示提交 DAG，你可以查看提交、追踪重写前后的变更 ID，并以可视化方式浏览分支与书签。工作区在同一面板中统一管理，同一仓库的多个工作副本井然有序。内置差异查看器支持并排高亮改动，并可逐文件暂存与审阅。集成的代码评审流程让你在改动落地前阅读并评论，GitHub Pull Request 支持则把本地工作直接接入远程协作。所有操作都记录在可撤销的操作历史中，实验因此变得安全：你可以随时回退操作、恢复先前状态。jjgo 原生运行于 Windows、Linux 与 macOS，定位是一个专注的桌面工作台，而非命令行的简单封装。",
+		"zh-TW": "jjgo 是一款原生跨平台的 Jujutsu（jj）桌面用戶端，目標是讓這套版本控制模型既易於上手又不失強大。它以可互動的圖形展示提交 DAG，你可以檢視提交、追蹤重寫前後的變更 ID，並以視覺化方式瀏覽分支與書籤。工作區在同一面板中統一管理，同一儲存庫的多個工作副本井然有序。內建差異檢視器支援並排標示改動，並可逐檔案暫存與審閱。整合的程式碼審查流程讓你在改動落地前閱讀並評論，GitHub Pull Request 支援則把本機工作直接接入遠端協作。所有操作都記錄在可復原的操作歷史中，實驗因此變得安全：你可以隨時回復操作、還原先前的狀態。jjgo 原生執行於 Windows、Linux 與 macOS，定位是一個專注的桌面工作台，而非命令列的簡單封裝。",
+		"ja": "jjgo は Jujutsu（jj）向けのクロスプラットフォーム対応ネイティブデスクトップクライアントです。このバージョン管理モデルを、その力を損なわずに扱いやすくすることを目指しています。コミット DAG をインタラクティブなグラフとして表示し、コミットの確認、リライトをまたいだチェンジ ID の追跡、ブランチやブックマークの視覚的な移動ができます。ワークスペースは 1 つのパネルで管理され、同一リポジトリの複数の作業コピーを整理された状態に保ちます。内蔵の差分ビューアは変更を並べて強調表示し、ファイル単位のステージングとレビューに対応します。統合されたコードレビューの流れにより、変更が反映される前に読んでコメントでき、GitHub プルリクエスト対応によってローカルの作業をリモートの共同作業へ直接つなげられます。すべての操作は取り消し可能な操作履歴に記録されるため、実験は安全です。いつでも操作を巻き戻し、以前の状態に復元できます。jjgo は Windows、Linux、macOS 上でネイティブに動作し、コマンドラインの薄いラッパーではなく、集中して作業できるデスクトップワークベンチとして設計されています。",
+		"ko": "jjgo는 Jujutsu(jj)를 위한 크로스 플랫폼 네이티브 데스크톱 클라이언트로, 이 버전 관리 모델의 강력함을 그대로 유지하면서도 쉽게 다룰 수 있도록 만드는 것을 목표로 합니다. 커밋 DAG를 인터랙티브 그래프로 보여 주어 커밋을 살펴보고, 리라이트 전후의 체인지 ID를 추적하며, 브랜치와 북마크를 시각적으로 탐색할 수 있습니다. 워크스페이스는 하나의 패널에서 관리되어 같은 저장소의 여러 작업 복사본을 정돈된 상태로 유지합니다. 내장 diff 뷰어는 변경 사항을 나란히 강조 표시하고 파일 단위 스테이징과 검토를 지원합니다. 통합된 코드 리뷰 흐름을 통해 변경이 반영되기 전에 읽고 코멘트할 수 있으며, GitHub 풀 리퀘스트 지원으로 로컬 작업을 원격 협업에 바로 연결합니다. 모든 작업은 실행 취소 가능한 작업 기록에 남기 때문에 실험이 안전합니다. 언제든지 작업을 되돌리고 이전 상태로 복원할 수 있습니다. jjgo는 Windows, Linux, macOS에서 네이티브로 동작하며, 명령줄을 얇게 감싼 도구가 아니라 집중적인 작업을 위한 데스크톱 워크벤치로 설계되었습니다."
+	},
+	"added": "2026-12-31T00:00:00Z"
 }
