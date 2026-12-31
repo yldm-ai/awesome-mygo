@@ -13,10 +13,22 @@
 	"url": "https://miora.ink/",
 	"repo": "ywxzm03/Miora",
 	"summary": {
-		"en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+		"en": "A lightweight native local Markdown editor crafted for focused, distraction-free writing.",
+		"zh-CN": "轻量优雅的原生本地 Markdown 编辑器，界面简洁低干扰，专为沉浸式写作打造",
+		"zh-TW": "輕量優雅的原生本機 Markdown 編輯器，介面簡潔低干擾，專為沉浸式寫作打造",
+		"ja": "軽快で洗練されたネイティブのローカル Markdown エディタ。没入感のある執筆に特化",
+		"ko": "몰입형 글쓰기에 집중한 가볍고 깔끔한 네이티브 로컬 Markdown 에디터"
 	},
 	"description": {
-		"en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+		"en": "Miora is a local Markdown editor built with MyGo Native UI for macOS, Windows, and Linux. Focused rather than bloated, it stands out for its lightweight, low-distraction interactions crafted for immersive writing. It supports CommonMark and GFM (tables, task lists, strikethrough, autolinks), inline and block LaTeX math (with CJK support), Mermaid diagrams, multi-language syntax highlighting, GitHub Alerts, footnotes, Frontmatter, SVG, HTML tables, and <details> collapsible blocks, along with typewriter and immersive modes to help you stay in flow.",
+		"zh-CN": "Miora 是一款基于 MyGo Native UI 实现的本地 Markdown 编辑器，支持 macOS、Windows、Linux 三端；功能不多，但胜在轻量与低干扰交互，专为沉浸式写作而设计；支持 CommonMark 与 GFM（表格、任务列表、删除线、自动链接）、LaTeX 行内与块级数学公式（支持中文）、Mermaid 图表、多语言代码块语法高亮、GitHub Alerts 提示块、脚注、Frontmatter、SVG、HTML 表格与 <details> 折叠块；支持打字机模式与沉浸模式，让写作进入心流",
+		"zh-TW": "Miora 是一款基於 MyGo Native UI 實作的本機 Markdown 編輯器，支援 macOS、Windows、Linux 三端；功能不多，但勝在輕量與低干擾互動，專為沉浸式寫作而設計；支援 CommonMark 與 GFM（表格、任務清單、刪除線、自動連結）、LaTeX 行內與區塊數學公式（支援中文）、Mermaid 圖表、多語言程式碼區塊語法高亮、GitHub Alerts 提示區塊、註腳、Frontmatter、SVG、HTML 表格與 <details> 折疊區塊；支援打字機模式與沉浸模式，讓寫作進入心流",
+		"ja": "Miora は MyGo Native UI で構築された macOS・Windows・Linux 対応のローカル Markdown エディタです。機能は絞りつつ、軽快で邪魔の少ない操作性にこだわり、没入感のある執筆のために設計されています。CommonMark・GFM（表、タスクリスト、取り消し線、自動リンク）、日本語や中国語対応のインライン／ブロック LaTeX 数式、Mermaid 図、多言語コードハイライト、GitHub Alerts、脚注、Frontmatter、SVG、HTML テーブル、<details> 折りたたみブロックに対応し、タイプライターモードと没入モードで執筆に集中できます",
+		"ko": "Miora는 macOS, Windows, Linux를 지원하는 MyGo Native UI 기반 로컬 Markdown 에디터입니다. 기능은 간결하지만 가볍고 방해 없는 인터랙션에 집중해 몰입형 글쓰기에 최적화되어 있습니다. CommonMark와 GFM(표, 작업 목록, 취소선, 자동 링크), 인라인·블록 LaTeX 수식(한중일 문자 지원), Mermaid 다이어그램, 다국어 코드 구문 강조, GitHub Alerts, 각주, Frontmatter, SVG, HTML 표, <details> 접기 블록을 지원하며 타자기 모드와 몰입 모드로 글쓰기 흐름을 유지할 수 있습니다"
 	},
+	"icon": {
+		"file": "miora.webp"
+	},
+	"screenshot": "miora.webp",
 	"added": "2026-12-31T12:11:08Z"
 }
