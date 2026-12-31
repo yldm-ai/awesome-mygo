@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "miora",
+	"name": "Miora",
+	"author": "ywxzm03",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://miora.ink/",
+	"repo": "ywxzm03/Miora",
+	"summary": {
+		"en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+	},
+	"description": {
+		"en": "本地Markdown编辑器，为沉浸式写作而设计，简洁且优雅"
+	},
+	"added": "2026-12-31T12:11:08Z"
+}
