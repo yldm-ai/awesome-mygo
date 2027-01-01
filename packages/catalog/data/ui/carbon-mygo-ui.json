@@ -7,6 +7,8 @@
 	"surface": "native",
 	"repo": "AkagiYui/carbon-mygo-ui",
 	"url": "https://github.com/AkagiYui/carbon-mygo-ui",
+	"homepage": "https://akagiyui.github.io/carbon-mygo-ui/",
+	"screenshot": "carbon-mygo-ui.webp",
 	"summary": {
 		"en": "An independent implementation of the Carbon Design System for native MyGo apps. Includes forms, data tables, date pickers, four themes, 102 Carbon icons and an interactive gallery with Go examples.",
 		"zh-CN": "为 MyGo 原生应用独立实现的 Carbon 组件库，提供表单、数据表格、日期选择器、四套主题和 102 个 Carbon 图标。可在交互式示例中查看 Go 源码。",
