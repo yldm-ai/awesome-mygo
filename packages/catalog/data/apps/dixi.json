@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dixi",
+	"name": "Dixi",
+	"author": "sao-coding",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux"
+	],
+	"group": "ai",
+	"url": "https://github.com/sao-coding/dixi",
+	"repo": "sao-coding/dixi",
+	"summary": {
+		"en": "Build an AI that talks like you from your own chat history. Local analysis of Instagram, Messenger, Discord and LINE exports, turned into a SKILL.md voice file. Analysis stays on your computer. Windows and Linux (Linux build not yet tested on real hardware); no macOS."
+	},
+	"description": {
+		"en": "Build an AI that talks like you from your own chat history. Local analysis of Instagram, Messenger, Discord and LINE exports, turned into a SKILL.md voice file. Analysis stays on your computer. Windows and Linux (Linux build not yet tested on real hardware); no macOS."
+	},
+	"added": "2027-01-01T09:57:19Z"
+}
